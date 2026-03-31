@@ -1,0 +1,13 @@
+Play stop
+Disable menu item "Undo cut selection"
+Ask for cut confirm
+Get parameters from recorder window
+Enable parent window
+Destroy recorder window
+CnfOpen
+CnfOpen ok
+CnfSave
+CnfSave ok
+CnfClose ok
+Recorder Window Destroy ok
+Recorder closed, end of log

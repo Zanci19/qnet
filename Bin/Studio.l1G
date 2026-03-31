@@ -1,0 +1,2504 @@
+Dec 19, 2025   17:29:56.886   WLOG: 17:29:56.886   LOG: Qnet started
+Dec 19, 2025   17:29:56.911   WLOG: 17:29:56.910   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+Dec 19, 2025   17:29:56.911   WLOG: 17:29:56.911   Error loading C:\Qnet\Data\LastPlay.txt
+Dec 19, 2025   17:29:56.930   WLOG: 17:29:56.929   0 of 0 songs found
+Dec 19, 2025   17:29:58.453   Block2Playlist db = 2a72358, v = 0, rec = 0
+Dec 19, 2025   17:29:58.453   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 0);
+Dec 19, 2025   17:29:58.453   Block2Playlist db = 2a72358, v = 0, rec = 1
+Dec 19, 2025   17:29:58.454   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 1);
+Dec 19, 2025   17:29:58.454   Block2Playlist db = 2a72358, v = 0, rec = 2
+Dec 19, 2025   17:29:58.454   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 2);
+Dec 19, 2025   17:29:58.454   Block2Playlist db = 2a72358, v = 0, rec = 3
+Dec 19, 2025   17:29:58.454   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 3);
+Dec 19, 2025   17:29:58.454   Block2Playlist db = 2a72358, v = 0, rec = 4
+Dec 19, 2025   17:29:58.454   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 4);
+Dec 19, 2025   17:29:58.454   Block2Playlist db = 2a72358, v = 0, rec = 5
+Dec 19, 2025   17:29:58.454   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 5);
+Dec 19, 2025   17:29:58.454   Block2Playlist db = 2a72358, v = 0, rec = 6
+Dec 19, 2025   17:29:58.454   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 6);
+Dec 19, 2025   17:29:58.454   Block2Playlist db = 2a72358, v = 0, rec = 7
+Dec 19, 2025   17:29:58.454   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 7);
+Dec 19, 2025   17:29:58.454   Block2Playlist db = 2a72358, v = 0, rec = 8
+Dec 19, 2025   17:29:58.454   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 8);
+Dec 19, 2025   17:29:58.454   Block2Playlist db = 2a72358, v = 0, rec = 9
+Dec 19, 2025   17:29:58.455   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 9);
+Dec 19, 2025   17:29:58.455   Block2Playlist db = 2a72358, v = 0, rec = 10
+Dec 19, 2025   17:29:58.455   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 10);
+Dec 19, 2025   17:29:58.455   Block2Playlist db = 2a72358, v = 0, rec = 11
+Dec 19, 2025   17:29:58.455   event->GetDBFromRecord(block = 2a72358, blockview = 0, blockrecord = 11);
+Dec 19, 2025   17:29:58.468   Pcx DLL not found
+Dec 19, 2025   17:29:58.486   WLOG: 17:29:58.486   Qnet Studio Version 1.70, Jul 16 2002
+Dec 19, 2025   17:29:58.487   WLOG: 17:29:58.486   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+Dec 19, 2025   17:29:58.487   WLOG: 17:29:58.487   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+Dec 19, 2025   17:29:58.487   WLOG: 17:29:58.487   Operating System is Windows NT, 6.2.9200
+Dec 19, 2025   17:29:58.488   WLOG: 17:29:58.487   Physical memory 2047 MB, available for page file 4095 MB
+Dec 19, 2025   17:29:58.489   WLOG: 17:29:58.488   EditPlaylist1 1
+Dec 19, 2025   17:29:58.489   AuUnschedule, not playing
+Dec 19, 2025   17:29:58.489   WLOG: 17:29:58.489   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:29:58.489   WLOG: 17:29:58.489   EditPlaylist1 0
+Dec 19, 2025   17:29:58.490   WLOG: 17:29:58.489   EditPlaylist1 2
+Dec 19, 2025   17:29:58.490   AuUnschedule, not playing
+Dec 19, 2025   17:29:58.490   WLOG: 17:29:58.490   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:29:58.490   WLOG: 17:29:58.490   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:29:58.491   WLOG: 17:29:58.491   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:29:58.491   AuUnschedule, not playing
+Dec 19, 2025   17:29:58.491   Starting to refill playlist from event 0
+Dec 19, 2025   17:29:58.492   WLOG: 17:29:58.492   EditPlaylist2 0
+Dec 19, 2025   17:29:58.492   WLOG: 17:29:58.492   Auto delete processing C:\Qnet\News
+Dec 19, 2025   17:29:58.493   WLOG: 17:29:58.493   Auto delete processing C:\Qnet\Reports
+Dec 19, 2025   17:29:58.493   WLOG: 17:29:58.493   Deleting old files in C:\Qnet\Logs\Studio.wrk
+Dec 19, 2025   17:29:59.638   WLOG: 17:29:59.638   LOG: Qnet terminated
+Dec 19, 2025   17:33:26.000   WLOG: 17:33:26.000   LOG: Qnet started
+Dec 19, 2025   17:33:26.023   WLOG: 17:33:26.023   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+Dec 19, 2025   17:33:26.024   WLOG: 17:33:26.023   Error loading C:\Qnet\Data\LastPlay.txt
+Dec 19, 2025   17:33:26.042   WLOG: 17:33:26.042   0 of 0 songs found
+Dec 19, 2025   17:33:27.566   Block2Playlist db = 2b42358, v = 0, rec = 0
+Dec 19, 2025   17:33:27.566   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 0);
+Dec 19, 2025   17:33:27.566   Block2Playlist db = 2b42358, v = 0, rec = 1
+Dec 19, 2025   17:33:27.566   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 1);
+Dec 19, 2025   17:33:27.566   Block2Playlist db = 2b42358, v = 0, rec = 2
+Dec 19, 2025   17:33:27.566   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 2);
+Dec 19, 2025   17:33:27.566   Block2Playlist db = 2b42358, v = 0, rec = 3
+Dec 19, 2025   17:33:27.567   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 3);
+Dec 19, 2025   17:33:27.567   Block2Playlist db = 2b42358, v = 0, rec = 4
+Dec 19, 2025   17:33:27.567   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 4);
+Dec 19, 2025   17:33:27.567   Block2Playlist db = 2b42358, v = 0, rec = 5
+Dec 19, 2025   17:33:27.567   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 5);
+Dec 19, 2025   17:33:27.567   Block2Playlist db = 2b42358, v = 0, rec = 6
+Dec 19, 2025   17:33:27.567   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 6);
+Dec 19, 2025   17:33:27.567   Block2Playlist db = 2b42358, v = 0, rec = 7
+Dec 19, 2025   17:33:27.567   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 7);
+Dec 19, 2025   17:33:27.567   Block2Playlist db = 2b42358, v = 0, rec = 8
+Dec 19, 2025   17:33:27.567   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 8);
+Dec 19, 2025   17:33:27.567   Block2Playlist db = 2b42358, v = 0, rec = 9
+Dec 19, 2025   17:33:27.567   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 9);
+Dec 19, 2025   17:33:27.568   Block2Playlist db = 2b42358, v = 0, rec = 10
+Dec 19, 2025   17:33:27.568   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 10);
+Dec 19, 2025   17:33:27.568   Block2Playlist db = 2b42358, v = 0, rec = 11
+Dec 19, 2025   17:33:27.568   event->GetDBFromRecord(block = 2b42358, blockview = 0, blockrecord = 11);
+Dec 19, 2025   17:33:27.584   Pcx DLL not found
+Dec 19, 2025   17:33:27.603   WLOG: 17:33:27.603   Qnet Studio Version 1.70, Jul 16 2002
+Dec 19, 2025   17:33:27.603   WLOG: 17:33:27.603   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+Dec 19, 2025   17:33:27.604   WLOG: 17:33:27.604   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+Dec 19, 2025   17:33:27.604   WLOG: 17:33:27.604   Operating System is Windows NT, 6.2.9200
+Dec 19, 2025   17:33:27.605   WLOG: 17:33:27.605   Physical memory 2047 MB, available for page file 4095 MB
+Dec 19, 2025   17:33:27.607   WLOG: 17:33:27.606   EditPlaylist1 1
+Dec 19, 2025   17:33:27.607   AuUnschedule, not playing
+Dec 19, 2025   17:33:27.607   WLOG: 17:33:27.607   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:33:27.608   WLOG: 17:33:27.607   EditPlaylist1 0
+Dec 19, 2025   17:33:27.608   WLOG: 17:33:27.608   EditPlaylist1 2
+Dec 19, 2025   17:33:27.608   AuUnschedule, not playing
+Dec 19, 2025   17:33:27.609   WLOG: 17:33:27.608   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:33:27.609   WLOG: 17:33:27.609   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:33:27.609   WLOG: 17:33:27.609   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:33:27.610   AuUnschedule, not playing
+Dec 19, 2025   17:33:27.610   Starting to refill playlist from event 0
+Dec 19, 2025   17:33:27.611   WLOG: 17:33:27.611   EditPlaylist2 0
+Dec 19, 2025   17:33:27.611   WLOG: 17:33:27.611   Auto delete processing C:\Qnet\News
+Dec 19, 2025   17:33:27.612   WLOG: 17:33:27.612   Auto delete processing C:\Qnet\Reports
+Dec 19, 2025   17:33:27.612   WLOG: 17:33:27.612   Deleting old files in C:\Qnet\Logs\Studio.wrk
+Dec 19, 2025   17:33:27.662   STUDIO WM_PAINT timer
+Dec 19, 2025   17:33:27.663   WLOG: 17:33:27.663   EditPlaylist1 1
+Dec 19, 2025   17:33:27.663   AuUnschedule, not playing
+Dec 19, 2025   17:33:27.663   WLOG: 17:33:27.663   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:33:27.664   WLOG: 17:33:27.664   EditPlaylist1 0
+Dec 19, 2025   17:33:27.664   WLOG: 17:33:27.664   EditPlaylist1 2
+Dec 19, 2025   17:33:27.664   AuUnschedule, not playing
+Dec 19, 2025   17:33:27.664   WLOG: 17:33:27.664   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:33:27.665   WLOG: 17:33:27.664   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:33:27.665   WLOG: 17:33:27.665   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:33:27.665   AuUnschedule, not playing
+Dec 19, 2025   17:33:27.665   Starting to refill playlist from event 0
+Dec 19, 2025   17:33:27.667   WLOG: 17:33:27.666   EditPlaylist2 0
+Dec 19, 2025   17:33:27.667   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:33:27.668   STUDIO WM_PAINT done
+Dec 19, 2025   17:33:32.610   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:33:32.610   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:33:32.610   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:33:32.610   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:33:32.610   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:33:32.610   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:33:37.608   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:33:37.608   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:33:37.608   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:33:37.608   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:33:37.609   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:33:37.609   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:33:42.605   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:33:42.605   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:33:42.605   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:33:42.606   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:33:42.606   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:33:42.606   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:33:47.606   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:33:47.606   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:33:47.606   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:33:47.606   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:33:47.607   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:33:47.607   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:33:52.609   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:33:52.609   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:33:52.609   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:33:52.610   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:33:52.610   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:33:52.610   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:33:57.603   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:33:57.603   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:33:57.603   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:33:57.604   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:33:57.604   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:33:57.604   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:00.007   STUDIO WM_PAINT timer
+Dec 19, 2025   17:34:00.007   WLOG: 17:34:00.007   EditPlaylist1 1
+Dec 19, 2025   17:34:00.008   AuUnschedule, not playing
+Dec 19, 2025   17:34:00.008   WLOG: 17:34:00.008   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:34:00.008   WLOG: 17:34:00.008   EditPlaylist1 0
+Dec 19, 2025   17:34:00.009   WLOG: 17:34:00.008   EditPlaylist1 2
+Dec 19, 2025   17:34:00.009   AuUnschedule, not playing
+Dec 19, 2025   17:34:00.009   WLOG: 17:34:00.009   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:34:00.011   WLOG: 17:34:00.011   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:34:00.012   WLOG: 17:34:00.012   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:34:00.012   AuUnschedule, not playing
+Dec 19, 2025   17:34:00.012   Starting to refill playlist from event 0
+Dec 19, 2025   17:34:00.013   WLOG: 17:34:00.013   EditPlaylist2 0
+Dec 19, 2025   17:34:00.013   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:34:00.014   STUDIO WM_PAINT done
+Dec 19, 2025   17:34:02.627   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:02.628   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:02.628   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:02.628   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:02.628   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:02.628   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:07.618   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:07.618   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:07.618   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:07.618   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:07.618   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:07.618   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:12.622   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:12.623   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:12.623   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:12.623   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:12.623   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:12.623   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:17.623   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:17.623   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:17.623   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:17.623   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:17.623   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:17.624   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:22.620   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:22.621   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:22.621   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:22.621   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:22.621   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:22.621   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:27.606   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:34:27.607   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:34:27.608   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:34:27.608   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:34:27.608   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:34:27.608   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:34:27.622   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:27.622   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:27.622   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:27.622   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:27.622   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:27.623   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:32.625   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:32.626   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:32.626   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:32.626   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:32.626   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:32.626   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:37.644   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:37.644   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:37.644   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:37.645   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:37.645   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:37.645   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:42.655   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:42.655   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:42.655   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:42.656   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:42.656   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:42.656   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:47.648   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:47.648   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:47.648   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:47.648   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:47.649   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:47.649   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:52.655   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:52.655   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:52.655   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:52.656   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:52.656   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:52.656   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:34:57.646   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:34:57.646   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:34:57.646   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:34:57.646   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:34:57.646   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:34:57.647   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:00.031   STUDIO WM_PAINT timer
+Dec 19, 2025   17:35:00.031   WLOG: 17:35:00.031   EditPlaylist1 1
+Dec 19, 2025   17:35:00.032   AuUnschedule, not playing
+Dec 19, 2025   17:35:00.032   WLOG: 17:35:00.032   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:35:00.033   WLOG: 17:35:00.032   EditPlaylist1 0
+Dec 19, 2025   17:35:00.033   WLOG: 17:35:00.033   EditPlaylist1 2
+Dec 19, 2025   17:35:00.033   AuUnschedule, not playing
+Dec 19, 2025   17:35:00.034   WLOG: 17:35:00.033   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:35:00.034   WLOG: 17:35:00.034   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:35:00.034   WLOG: 17:35:00.034   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:35:00.035   AuUnschedule, not playing
+Dec 19, 2025   17:35:00.035   Starting to refill playlist from event 0
+Dec 19, 2025   17:35:00.036   WLOG: 17:35:00.036   EditPlaylist2 0
+Dec 19, 2025   17:35:00.036   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:35:00.037   STUDIO WM_PAINT done
+Dec 19, 2025   17:35:02.648   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:02.648   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:02.648   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:02.649   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:02.649   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:02.649   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:07.646   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:07.646   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:07.646   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:07.647   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:07.647   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:07.647   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:12.661   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:12.661   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:12.661   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:12.661   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:12.662   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:12.662   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:17.657   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:17.657   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:17.657   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:17.658   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:17.658   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:17.658   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:22.656   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:22.656   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:22.656   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:22.656   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:22.656   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:22.656   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:27.613   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:35:27.614   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:35:27.614   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:35:27.614   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:35:27.615   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:35:27.615   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:35:27.661   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:27.661   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:27.662   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:27.662   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:27.662   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:27.662   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:32.663   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:32.663   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:32.664   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:32.664   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:32.664   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:32.664   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:37.667   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:37.668   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:37.668   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:37.668   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:37.668   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:37.668   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:42.680   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:42.680   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:42.680   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:42.681   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:42.681   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:42.681   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:47.695   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:47.695   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:47.695   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:47.695   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:47.696   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:47.696   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:52.704   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:52.705   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:52.705   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:52.705   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:52.705   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:52.705   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:35:57.696   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:35:57.696   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:35:57.696   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:35:57.696   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:35:57.696   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:35:57.696   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:00.036   STUDIO WM_PAINT timer
+Dec 19, 2025   17:36:00.036   WLOG: 17:36:00.036   EditPlaylist1 1
+Dec 19, 2025   17:36:00.036   AuUnschedule, not playing
+Dec 19, 2025   17:36:00.037   WLOG: 17:36:00.036   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:36:00.037   WLOG: 17:36:00.037   EditPlaylist1 0
+Dec 19, 2025   17:36:00.038   WLOG: 17:36:00.037   EditPlaylist1 2
+Dec 19, 2025   17:36:00.038   AuUnschedule, not playing
+Dec 19, 2025   17:36:00.038   WLOG: 17:36:00.038   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:36:00.038   WLOG: 17:36:00.038   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:36:00.039   WLOG: 17:36:00.038   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:36:00.039   AuUnschedule, not playing
+Dec 19, 2025   17:36:00.039   Starting to refill playlist from event 0
+Dec 19, 2025   17:36:00.040   WLOG: 17:36:00.040   EditPlaylist2 0
+Dec 19, 2025   17:36:00.040   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:36:00.040   STUDIO WM_PAINT done
+Dec 19, 2025   17:36:02.704   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:02.704   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:02.704   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:02.704   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:02.704   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:02.704   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:07.695   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:07.695   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:07.695   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:07.696   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:07.696   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:07.696   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:12.703   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:12.703   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:12.703   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:12.703   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:12.704   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:12.704   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:17.710   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:17.710   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:17.710   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:17.710   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:17.711   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:17.711   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:22.714   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:22.714   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:22.714   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:22.714   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:22.714   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:22.714   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:27.608   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:36:27.609   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:36:27.610   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:36:27.610   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:36:27.610   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:36:27.610   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:36:27.718   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:27.718   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:27.718   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:27.719   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:27.719   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:27.719   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:32.713   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:32.713   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:32.713   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:32.713   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:32.713   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:32.714   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:37.709   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:37.709   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:37.709   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:37.709   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:37.709   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:37.709   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:42.709   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:42.709   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:42.709   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:42.709   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:42.709   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:42.709   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:47.726   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:47.727   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:47.727   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:47.727   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:47.727   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:47.728   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:52.728   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:52.728   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:52.728   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:52.728   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:52.728   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:52.728   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:36:57.728   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:36:57.728   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:36:57.729   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:36:57.729   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:36:57.729   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:36:57.729   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:00.024   STUDIO WM_PAINT timer
+Dec 19, 2025   17:37:00.024   WLOG: 17:37:00.024   EditPlaylist1 1
+Dec 19, 2025   17:37:00.025   AuUnschedule, not playing
+Dec 19, 2025   17:37:00.025   WLOG: 17:37:00.025   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:37:00.025   WLOG: 17:37:00.025   EditPlaylist1 0
+Dec 19, 2025   17:37:00.026   WLOG: 17:37:00.026   EditPlaylist1 2
+Dec 19, 2025   17:37:00.026   AuUnschedule, not playing
+Dec 19, 2025   17:37:00.026   WLOG: 17:37:00.026   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:37:00.027   WLOG: 17:37:00.026   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:37:00.027   WLOG: 17:37:00.027   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:37:00.027   AuUnschedule, not playing
+Dec 19, 2025   17:37:00.027   Starting to refill playlist from event 0
+Dec 19, 2025   17:37:00.028   WLOG: 17:37:00.027   EditPlaylist2 0
+Dec 19, 2025   17:37:00.028   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:37:00.028   STUDIO WM_PAINT done
+Dec 19, 2025   17:37:02.742   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:02.742   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:02.742   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:02.742   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:02.743   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:02.743   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:07.754   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:07.754   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:07.754   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:07.754   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:07.754   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:07.754   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:12.750   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:12.750   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:12.751   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:12.751   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:12.751   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:12.751   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:17.744   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:17.744   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:17.745   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:17.745   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:17.745   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:17.745   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:22.748   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:22.748   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:22.749   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:22.749   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:22.749   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:22.749   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:27.604   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:37:27.605   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:37:27.605   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:37:27.606   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:37:27.606   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:37:27.606   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:37:27.746   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:27.746   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:27.746   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:27.747   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:27.747   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:27.747   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:32.744   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:32.744   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:32.744   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:32.744   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:32.745   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:32.745   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:37.744   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:37.744   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:37.744   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:37.744   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:37.744   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:37.745   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:42.755   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:42.755   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:42.755   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:42.755   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:42.755   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:42.756   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:47.742   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:47.742   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:47.742   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:47.743   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:47.743   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:47.743   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:52.753   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:52.753   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:52.753   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:52.754   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:52.754   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:52.754   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:37:57.741   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:37:57.741   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:37:57.741   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:37:57.741   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:37:57.741   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:37:57.742   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:00.047   STUDIO WM_PAINT timer
+Dec 19, 2025   17:38:00.047   WLOG: 17:38:00.047   EditPlaylist1 1
+Dec 19, 2025   17:38:00.049   AuUnschedule, not playing
+Dec 19, 2025   17:38:00.049   WLOG: 17:38:00.049   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:38:00.049   WLOG: 17:38:00.049   EditPlaylist1 0
+Dec 19, 2025   17:38:00.050   WLOG: 17:38:00.050   EditPlaylist1 2
+Dec 19, 2025   17:38:00.050   AuUnschedule, not playing
+Dec 19, 2025   17:38:00.050   WLOG: 17:38:00.050   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:38:00.051   WLOG: 17:38:00.050   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:38:00.051   WLOG: 17:38:00.051   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:38:00.051   AuUnschedule, not playing
+Dec 19, 2025   17:38:00.051   Starting to refill playlist from event 0
+Dec 19, 2025   17:38:00.052   WLOG: 17:38:00.052   EditPlaylist2 0
+Dec 19, 2025   17:38:00.053   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:38:00.053   STUDIO WM_PAINT done
+Dec 19, 2025   17:38:02.751   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:02.751   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:02.751   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:02.751   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:02.751   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:02.751   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:07.747   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:07.747   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:07.747   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:07.747   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:07.747   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:07.747   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:12.745   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:12.745   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:12.746   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:12.746   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:12.746   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:12.746   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:17.743   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:17.743   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:17.743   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:17.743   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:17.743   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:17.744   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:22.748   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:22.748   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:22.748   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:22.748   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:22.748   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:22.748   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:27.621   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:38:27.622   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:38:27.623   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:38:27.623   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:38:27.623   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:38:27.623   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:38:27.745   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:27.745   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:27.745   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:27.745   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:27.746   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:27.746   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:32.748   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:32.748   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:32.748   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:32.748   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:32.748   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:32.748   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:37.753   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:37.753   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:37.753   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:37.753   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:37.753   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:37.753   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:42.748   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:42.749   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:42.749   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:42.749   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:42.749   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:42.749   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:47.746   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:47.746   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:47.746   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:47.746   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:47.747   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:47.747   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:52.743   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:52.743   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:52.743   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:52.743   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:52.744   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:52.744   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:38:57.754   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:38:57.755   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:38:57.755   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:38:57.755   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:38:57.755   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:38:57.755   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:00.025   STUDIO WM_PAINT timer
+Dec 19, 2025   17:39:00.025   WLOG: 17:39:00.025   EditPlaylist1 1
+Dec 19, 2025   17:39:00.026   AuUnschedule, not playing
+Dec 19, 2025   17:39:00.026   WLOG: 17:39:00.026   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:39:00.027   WLOG: 17:39:00.027   EditPlaylist1 0
+Dec 19, 2025   17:39:00.027   WLOG: 17:39:00.027   EditPlaylist1 2
+Dec 19, 2025   17:39:00.028   AuUnschedule, not playing
+Dec 19, 2025   17:39:00.028   WLOG: 17:39:00.028   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:39:00.028   WLOG: 17:39:00.028   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:39:00.028   WLOG: 17:39:00.028   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:39:00.028   AuUnschedule, not playing
+Dec 19, 2025   17:39:00.029   Starting to refill playlist from event 0
+Dec 19, 2025   17:39:00.031   WLOG: 17:39:00.030   EditPlaylist2 0
+Dec 19, 2025   17:39:00.031   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:39:00.031   STUDIO WM_PAINT done
+Dec 19, 2025   17:39:02.744   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:02.744   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:02.744   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:02.744   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:02.744   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:02.745   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:07.740   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:07.740   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:07.740   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:07.740   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:07.740   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:07.741   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:12.740   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:12.740   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:12.740   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:12.740   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:12.740   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:12.741   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:17.750   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:17.750   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:17.750   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:17.750   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:17.751   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:17.751   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:22.740   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:22.741   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:22.741   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:22.741   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:22.741   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:22.741   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:27.628   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:39:27.629   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:39:27.629   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:39:27.629   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:39:27.630   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:39:27.630   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:39:27.753   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:27.753   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:27.753   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:27.753   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:27.753   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:27.753   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:32.746   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:32.746   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:32.746   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:32.746   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:32.746   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:32.746   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:37.742   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:37.742   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:37.742   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:37.743   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:37.743   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:37.743   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:42.746   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:42.747   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:42.747   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:42.747   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:42.747   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:42.747   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:47.753   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:47.753   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:47.753   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:47.753   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:47.754   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:47.754   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:52.749   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:52.750   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:52.750   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:52.750   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:52.750   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:52.750   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:39:57.752   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:39:57.752   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:39:57.752   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:39:57.753   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:39:57.753   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:39:57.753   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:00.010   STUDIO WM_PAINT timer
+Dec 19, 2025   17:40:00.010   WLOG: 17:40:00.010   EditPlaylist1 1
+Dec 19, 2025   17:40:00.011   AuUnschedule, not playing
+Dec 19, 2025   17:40:00.011   WLOG: 17:40:00.011   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:40:00.011   WLOG: 17:40:00.011   EditPlaylist1 0
+Dec 19, 2025   17:40:00.011   WLOG: 17:40:00.011   EditPlaylist1 2
+Dec 19, 2025   17:40:00.012   AuUnschedule, not playing
+Dec 19, 2025   17:40:00.012   WLOG: 17:40:00.012   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:40:00.012   WLOG: 17:40:00.012   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:40:00.013   WLOG: 17:40:00.012   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:40:00.013   AuUnschedule, not playing
+Dec 19, 2025   17:40:00.013   Starting to refill playlist from event 0
+Dec 19, 2025   17:40:00.014   WLOG: 17:40:00.014   EditPlaylist2 0
+Dec 19, 2025   17:40:00.015   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:40:00.015   STUDIO WM_PAINT done
+Dec 19, 2025   17:40:02.741   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:02.741   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:02.741   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:02.741   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:02.742   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:02.742   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:07.741   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:07.741   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:07.741   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:07.741   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:07.741   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:07.741   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:12.756   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:12.756   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:12.756   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:12.756   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:12.756   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:12.756   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:17.772   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:17.772   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:17.772   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:17.772   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:17.772   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:17.773   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:22.783   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:22.783   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:22.783   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:22.783   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:22.784   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:22.784   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:27.624   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:40:27.625   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:40:27.625   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:40:27.625   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:40:27.625   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:40:27.625   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:40:27.782   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:27.782   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:27.782   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:27.783   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:27.783   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:27.783   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:32.773   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:32.773   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:32.773   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:32.773   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:32.774   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:32.774   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:37.779   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:37.779   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:37.780   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:37.780   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:37.780   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:37.780   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:42.776   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:42.777   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:42.777   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:42.777   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:42.777   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:42.777   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:47.780   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:47.780   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:47.780   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:47.780   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:47.780   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:47.781   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:52.773   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:52.774   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:52.774   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:52.774   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:52.774   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:52.774   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:40:57.773   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:40:57.773   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:40:57.774   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:40:57.774   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:40:57.774   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:40:57.774   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:00.015   STUDIO WM_PAINT timer
+Dec 19, 2025   17:41:00.015   WLOG: 17:41:00.015   EditPlaylist1 1
+Dec 19, 2025   17:41:00.016   AuUnschedule, not playing
+Dec 19, 2025   17:41:00.016   WLOG: 17:41:00.016   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:41:00.016   WLOG: 17:41:00.016   EditPlaylist1 0
+Dec 19, 2025   17:41:00.017   WLOG: 17:41:00.016   EditPlaylist1 2
+Dec 19, 2025   17:41:00.017   AuUnschedule, not playing
+Dec 19, 2025   17:41:00.017   WLOG: 17:41:00.017   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:41:00.018   WLOG: 17:41:00.017   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:41:00.018   WLOG: 17:41:00.018   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:41:00.018   AuUnschedule, not playing
+Dec 19, 2025   17:41:00.018   Starting to refill playlist from event 0
+Dec 19, 2025   17:41:00.020   WLOG: 17:41:00.019   EditPlaylist2 0
+Dec 19, 2025   17:41:00.020   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:41:00.020   STUDIO WM_PAINT done
+Dec 19, 2025   17:41:02.774   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:02.774   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:02.774   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:02.774   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:02.775   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:02.775   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:07.782   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:07.783   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:07.783   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:07.783   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:07.783   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:07.783   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:12.774   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:12.774   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:12.774   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:12.776   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:12.776   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:12.776   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:17.783   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:17.783   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:17.783   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:17.783   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:17.783   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:17.783   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:22.783   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:22.785   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:22.785   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:22.785   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:22.785   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:22.785   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:27.620   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:41:27.621   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:41:27.621   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:41:27.621   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:41:27.622   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:41:27.622   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:41:27.778   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:27.778   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:27.778   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:27.778   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:27.778   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:27.778   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:32.786   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:32.786   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:32.786   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:32.786   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:32.786   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:32.786   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:37.780   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:37.781   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:37.781   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:37.781   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:37.781   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:37.781   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:42.779   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:42.779   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:42.780   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:42.780   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:42.780   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:42.780   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:47.781   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:47.781   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:47.781   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:47.782   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:47.782   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:47.782   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:52.774   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:52.774   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:52.774   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:52.774   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:52.774   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:52.775   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:41:57.796   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:41:57.796   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:41:57.796   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:41:57.796   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:41:57.796   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:41:57.796   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:00.021   STUDIO WM_PAINT timer
+Dec 19, 2025   17:42:00.021   WLOG: 17:42:00.021   EditPlaylist1 1
+Dec 19, 2025   17:42:00.022   AuUnschedule, not playing
+Dec 19, 2025   17:42:00.022   WLOG: 17:42:00.022   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:42:00.022   WLOG: 17:42:00.022   EditPlaylist1 0
+Dec 19, 2025   17:42:00.022   WLOG: 17:42:00.022   EditPlaylist1 2
+Dec 19, 2025   17:42:00.023   AuUnschedule, not playing
+Dec 19, 2025   17:42:00.023   WLOG: 17:42:00.023   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:42:00.023   WLOG: 17:42:00.023   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:42:00.024   WLOG: 17:42:00.023   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:42:00.024   AuUnschedule, not playing
+Dec 19, 2025   17:42:00.024   Starting to refill playlist from event 0
+Dec 19, 2025   17:42:00.025   WLOG: 17:42:00.025   EditPlaylist2 0
+Dec 19, 2025   17:42:00.025   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:42:00.025   STUDIO WM_PAINT done
+Dec 19, 2025   17:42:02.789   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:02.790   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:02.790   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:02.790   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:02.790   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:02.790   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:07.817   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:07.817   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:07.817   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:07.817   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:07.818   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:07.818   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:12.821   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:12.821   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:12.821   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:12.821   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:12.821   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:12.821   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:17.819   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:17.820   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:17.820   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:17.820   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:17.820   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:17.820   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:22.822   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:22.822   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:22.822   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:22.823   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:22.823   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:22.823   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:27.624   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:42:27.625   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:42:27.626   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:42:27.626   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:42:27.626   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:42:27.626   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:42:27.829   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:27.829   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:27.829   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:27.829   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:27.830   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:27.830   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:32.820   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:32.820   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:32.821   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:32.821   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:32.821   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:32.821   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:37.826   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:37.826   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:37.826   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:37.826   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:37.826   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:37.826   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:42.832   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:42.832   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:42.833   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:42.833   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:42.833   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:42.833   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:47.827   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:47.828   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:47.828   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:47.828   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:47.828   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:47.828   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:52.828   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:52.828   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:52.829   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:52.829   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:52.829   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:52.829   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:42:57.830   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:42:57.830   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:42:57.830   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:42:57.830   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:42:57.830   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:42:57.831   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:00.046   STUDIO WM_PAINT timer
+Dec 19, 2025   17:43:00.046   WLOG: 17:43:00.046   EditPlaylist1 1
+Dec 19, 2025   17:43:00.047   AuUnschedule, not playing
+Dec 19, 2025   17:43:00.047   WLOG: 17:43:00.047   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:43:00.048   WLOG: 17:43:00.047   EditPlaylist1 0
+Dec 19, 2025   17:43:00.048   WLOG: 17:43:00.048   EditPlaylist1 2
+Dec 19, 2025   17:43:00.048   AuUnschedule, not playing
+Dec 19, 2025   17:43:00.048   WLOG: 17:43:00.048   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:43:00.049   WLOG: 17:43:00.048   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:43:00.049   WLOG: 17:43:00.049   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:43:00.049   AuUnschedule, not playing
+Dec 19, 2025   17:43:00.049   Starting to refill playlist from event 0
+Dec 19, 2025   17:43:00.050   WLOG: 17:43:00.050   EditPlaylist2 0
+Dec 19, 2025   17:43:00.050   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:43:00.051   STUDIO WM_PAINT done
+Dec 19, 2025   17:43:02.819   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:02.819   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:02.819   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:02.819   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:02.819   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:02.819   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:07.822   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:07.823   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:07.823   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:07.823   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:07.824   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:07.824   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:12.819   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:12.819   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:12.820   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:12.820   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:12.820   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:12.820   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:17.819   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:17.819   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:17.819   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:17.819   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:17.819   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:17.819   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:22.821   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:22.822   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:22.822   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:22.822   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:22.822   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:22.822   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:27.617   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:43:27.618   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:43:27.618   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:43:27.619   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:43:27.619   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:43:27.619   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:43:27.821   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:27.821   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:27.822   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:27.822   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:27.822   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:27.822   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:32.833   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:32.833   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:32.834   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:32.834   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:32.834   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:32.834   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:37.824   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:37.824   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:37.824   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:37.824   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:37.824   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:37.825   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:42.819   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:42.819   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:42.819   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:42.820   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:42.820   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:42.820   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:47.826   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:47.826   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:47.826   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:47.826   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:47.826   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:47.827   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:52.829   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:52.829   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:52.830   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:52.830   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:52.830   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:52.830   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:43:57.824   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:43:57.824   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:43:57.824   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:43:57.824   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:43:57.824   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:43:57.825   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:00.051   STUDIO WM_PAINT timer
+Dec 19, 2025   17:44:00.051   WLOG: 17:44:00.051   EditPlaylist1 1
+Dec 19, 2025   17:44:00.052   AuUnschedule, not playing
+Dec 19, 2025   17:44:00.052   WLOG: 17:44:00.052   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:44:00.053   WLOG: 17:44:00.053   EditPlaylist1 0
+Dec 19, 2025   17:44:00.053   WLOG: 17:44:00.053   EditPlaylist1 2
+Dec 19, 2025   17:44:00.054   AuUnschedule, not playing
+Dec 19, 2025   17:44:00.054   WLOG: 17:44:00.054   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:44:00.054   WLOG: 17:44:00.054   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:44:00.055   WLOG: 17:44:00.054   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:44:00.055   AuUnschedule, not playing
+Dec 19, 2025   17:44:00.055   Starting to refill playlist from event 0
+Dec 19, 2025   17:44:00.057   WLOG: 17:44:00.056   EditPlaylist2 0
+Dec 19, 2025   17:44:00.057   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:44:00.057   STUDIO WM_PAINT done
+Dec 19, 2025   17:44:02.829   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:02.829   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:02.829   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:02.830   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:02.830   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:02.830   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:07.823   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:07.823   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:07.823   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:07.823   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:07.823   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:07.823   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:12.819   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:12.819   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:12.819   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:12.819   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:12.819   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:12.819   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:17.830   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:17.830   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:17.830   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:17.830   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:17.831   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:17.831   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:22.830   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:22.830   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:22.830   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:22.831   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:22.831   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:22.831   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:27.625   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:44:27.625   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:44:27.626   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:44:27.626   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:44:27.626   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:44:27.626   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:44:27.826   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:27.826   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:27.826   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:27.826   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:27.827   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:27.827   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:32.820   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:32.821   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:32.821   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:32.821   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:32.821   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:32.821   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:37.826   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:37.826   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:37.827   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:37.827   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:37.827   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:37.827   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:42.819   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:42.819   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:42.820   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:42.820   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:42.820   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:42.820   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:47.830   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:47.830   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:47.831   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:47.831   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:47.831   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:47.831   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:52.829   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:52.829   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:52.829   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:52.829   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:52.829   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:52.829   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:44:57.832   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:44:57.832   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:44:57.832   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:44:57.833   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:44:57.833   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:44:57.833   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:00.042   STUDIO WM_PAINT timer
+Dec 19, 2025   17:45:00.043   WLOG: 17:45:00.042   EditPlaylist1 1
+Dec 19, 2025   17:45:00.043   AuUnschedule, not playing
+Dec 19, 2025   17:45:00.043   WLOG: 17:45:00.043   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:45:00.043   WLOG: 17:45:00.043   EditPlaylist1 0
+Dec 19, 2025   17:45:00.044   WLOG: 17:45:00.044   EditPlaylist1 2
+Dec 19, 2025   17:45:00.044   AuUnschedule, not playing
+Dec 19, 2025   17:45:00.044   WLOG: 17:45:00.044   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:45:00.045   WLOG: 17:45:00.044   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:45:00.045   WLOG: 17:45:00.045   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:45:00.045   AuUnschedule, not playing
+Dec 19, 2025   17:45:00.045   Starting to refill playlist from event 0
+Dec 19, 2025   17:45:00.047   WLOG: 17:45:00.046   EditPlaylist2 0
+Dec 19, 2025   17:45:00.047   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:45:00.047   STUDIO WM_PAINT done
+Dec 19, 2025   17:45:02.833   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:02.833   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:02.833   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:02.834   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:02.834   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:02.834   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:07.834   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:07.835   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:07.835   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:07.835   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:07.835   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:07.835   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:12.844   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:12.844   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:12.844   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:12.844   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:12.845   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:12.845   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:17.838   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:17.839   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:17.839   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:17.839   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:17.839   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:17.839   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:22.846   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:22.846   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:22.847   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:22.847   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:22.847   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:22.847   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:27.619   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:45:27.620   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:45:27.620   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:45:27.621   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:45:27.621   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:45:27.621   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:45:27.833   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:27.834   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:27.834   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:27.834   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:27.834   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:27.834   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:32.836   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:32.836   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:32.836   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:32.836   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:32.837   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:32.837   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:37.841   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:37.842   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:37.842   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:37.842   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:37.842   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:37.842   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:42.846   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:42.846   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:42.846   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:42.846   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:42.846   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:42.846   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:47.847   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:47.847   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:47.847   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:47.847   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:47.848   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:47.848   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:52.837   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:52.837   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:52.837   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:52.837   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:52.838   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:52.838   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:45:57.846   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:45:57.846   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:45:57.846   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:45:57.846   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:45:57.846   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:45:57.847   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:00.003   STUDIO WM_PAINT timer
+Dec 19, 2025   17:46:00.003   WLOG: 17:46:00.003   EditPlaylist1 1
+Dec 19, 2025   17:46:00.004   AuUnschedule, not playing
+Dec 19, 2025   17:46:00.004   WLOG: 17:46:00.004   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:46:00.004   WLOG: 17:46:00.004   EditPlaylist1 0
+Dec 19, 2025   17:46:00.005   WLOG: 17:46:00.005   EditPlaylist1 2
+Dec 19, 2025   17:46:00.005   AuUnschedule, not playing
+Dec 19, 2025   17:46:00.005   WLOG: 17:46:00.005   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:46:00.005   WLOG: 17:46:00.005   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:46:00.006   WLOG: 17:46:00.006   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:46:00.006   AuUnschedule, not playing
+Dec 19, 2025   17:46:00.006   Starting to refill playlist from event 0
+Dec 19, 2025   17:46:00.007   WLOG: 17:46:00.007   EditPlaylist2 0
+Dec 19, 2025   17:46:00.007   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:46:00.008   STUDIO WM_PAINT done
+Dec 19, 2025   17:46:02.842   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:02.842   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:02.842   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:02.842   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:02.842   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:02.843   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:07.841   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:07.841   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:07.841   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:07.842   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:07.842   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:07.842   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:12.840   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:12.840   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:12.840   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:12.841   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:12.841   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:12.841   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:17.833   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:17.833   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:17.833   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:17.833   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:17.834   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:17.834   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:22.861   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:22.861   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:22.862   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:22.862   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:22.862   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:22.862   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:27.614   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:46:27.615   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:46:27.615   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:46:27.615   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:46:27.615   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:46:27.615   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:46:27.849   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:27.850   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:27.850   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:27.850   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:27.850   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:27.850   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:32.855   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:32.855   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:32.855   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:32.855   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:32.856   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:32.856   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:37.858   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:37.858   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:37.858   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:37.858   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:37.858   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:37.858   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:42.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:42.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:42.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:42.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:42.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:42.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:47.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:47.872   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:47.872   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:47.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:47.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:47.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:52.873   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:52.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:52.874   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:52.874   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:52.874   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:52.874   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:46:57.879   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:46:57.879   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:46:57.880   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:46:57.880   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:46:57.880   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:46:57.880   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:00.013   STUDIO WM_PAINT timer
+Dec 19, 2025   17:47:00.014   WLOG: 17:47:00.013   EditPlaylist1 1
+Dec 19, 2025   17:47:00.014   AuUnschedule, not playing
+Dec 19, 2025   17:47:00.014   WLOG: 17:47:00.014   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:47:00.014   WLOG: 17:47:00.014   EditPlaylist1 0
+Dec 19, 2025   17:47:00.015   WLOG: 17:47:00.015   EditPlaylist1 2
+Dec 19, 2025   17:47:00.015   AuUnschedule, not playing
+Dec 19, 2025   17:47:00.015   WLOG: 17:47:00.015   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:47:00.016   WLOG: 17:47:00.016   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:47:00.016   WLOG: 17:47:00.016   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:47:00.017   AuUnschedule, not playing
+Dec 19, 2025   17:47:00.017   Starting to refill playlist from event 0
+Dec 19, 2025   17:47:00.018   WLOG: 17:47:00.018   EditPlaylist2 0
+Dec 19, 2025   17:47:00.018   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:47:00.018   STUDIO WM_PAINT done
+Dec 19, 2025   17:47:02.876   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:02.876   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:02.877   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:02.877   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:02.877   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:02.877   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:07.869   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:07.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:07.869   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:07.869   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:07.870   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:07.870   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:12.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:12.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:12.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:12.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:12.871   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:12.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:17.879   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:17.879   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:17.880   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:17.880   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:17.880   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:17.880   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:22.868   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:22.868   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:22.868   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:22.869   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:22.869   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:22.869   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:27.625   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:47:27.626   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:47:27.627   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:47:27.627   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:47:27.627   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:47:27.628   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:47:27.879   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:27.879   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:27.879   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:27.879   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:27.879   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:27.879   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:32.873   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:32.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:32.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:32.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:32.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:32.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:37.870   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:37.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:37.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:37.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:37.871   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:37.871   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:42.869   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:42.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:42.869   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:42.869   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:42.869   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:42.870   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:47.877   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:47.877   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:47.877   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:47.877   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:47.877   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:47.878   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:52.873   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:52.874   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:52.874   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:52.874   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:52.874   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:52.874   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:47:57.868   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:47:57.868   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:47:57.868   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:47:57.868   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:47:57.868   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:47:57.869   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:00.028   STUDIO WM_PAINT timer
+Dec 19, 2025   17:48:00.028   WLOG: 17:48:00.028   EditPlaylist1 1
+Dec 19, 2025   17:48:00.029   AuUnschedule, not playing
+Dec 19, 2025   17:48:00.029   WLOG: 17:48:00.029   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:48:00.029   WLOG: 17:48:00.029   EditPlaylist1 0
+Dec 19, 2025   17:48:00.030   WLOG: 17:48:00.030   EditPlaylist1 2
+Dec 19, 2025   17:48:00.030   AuUnschedule, not playing
+Dec 19, 2025   17:48:00.030   WLOG: 17:48:00.030   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:48:00.030   WLOG: 17:48:00.030   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:48:00.031   WLOG: 17:48:00.031   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:48:00.031   AuUnschedule, not playing
+Dec 19, 2025   17:48:00.031   Starting to refill playlist from event 0
+Dec 19, 2025   17:48:00.032   WLOG: 17:48:00.032   EditPlaylist2 0
+Dec 19, 2025   17:48:00.032   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:48:00.033   STUDIO WM_PAINT done
+Dec 19, 2025   17:48:02.876   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:02.877   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:02.877   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:02.877   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:02.877   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:02.877   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:07.866   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:07.866   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:07.866   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:07.866   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:07.867   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:07.867   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:12.868   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:12.868   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:12.868   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:12.868   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:12.868   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:12.869   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:17.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:17.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:17.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:17.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:17.871   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:17.871   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:22.869   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:22.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:22.870   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:22.870   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:22.870   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:22.870   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:27.624   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:48:27.625   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:48:27.626   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:48:27.626   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:48:27.626   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:48:27.626   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:48:27.874   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:27.874   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:27.874   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:27.874   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:27.874   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:27.874   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:32.868   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:32.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:32.869   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:32.869   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:32.869   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:32.869   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:37.866   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:37.866   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:37.866   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:37.866   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:37.866   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:37.867   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:42.878   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:42.878   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:42.878   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:42.878   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:42.878   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:42.878   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:47.873   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:47.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:47.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:47.874   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:47.874   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:47.874   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:52.869   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:52.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:52.870   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:52.870   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:52.870   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:52.870   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:48:57.878   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:48:57.878   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:48:57.878   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:48:57.878   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:48:57.878   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:48:57.879   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:00.000   STUDIO WM_PAINT timer
+Dec 19, 2025   17:49:00.000   WLOG: 17:49:00.000   EditPlaylist1 1
+Dec 19, 2025   17:49:00.001   AuUnschedule, not playing
+Dec 19, 2025   17:49:00.001   WLOG: 17:49:00.001   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:49:00.001   WLOG: 17:49:00.001   EditPlaylist1 0
+Dec 19, 2025   17:49:00.002   WLOG: 17:49:00.002   EditPlaylist1 2
+Dec 19, 2025   17:49:00.002   AuUnschedule, not playing
+Dec 19, 2025   17:49:00.002   WLOG: 17:49:00.002   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:49:00.002   WLOG: 17:49:00.002   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:49:00.003   WLOG: 17:49:00.003   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:49:00.003   AuUnschedule, not playing
+Dec 19, 2025   17:49:00.003   Starting to refill playlist from event 0
+Dec 19, 2025   17:49:00.004   WLOG: 17:49:00.004   EditPlaylist2 0
+Dec 19, 2025   17:49:00.005   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:49:00.006   STUDIO WM_PAINT done
+Dec 19, 2025   17:49:02.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:02.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:02.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:02.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:02.871   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:02.871   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:07.878   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:07.878   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:07.878   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:07.879   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:07.879   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:07.879   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:12.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:12.872   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:12.872   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:12.872   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:12.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:12.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:17.868   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:17.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:17.869   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:17.869   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:17.869   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:17.869   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:22.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:22.872   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:22.872   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:22.872   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:22.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:22.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:27.625   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:49:27.626   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:49:27.626   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:49:27.627   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:49:27.627   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:49:27.627   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:49:27.875   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:27.876   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:27.876   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:27.876   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:27.876   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:27.876   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:32.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:32.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:32.872   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:32.872   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:32.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:32.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:37.866   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:37.866   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:37.866   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:37.867   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:37.867   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:37.867   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:42.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:42.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:42.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:42.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:42.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:42.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:47.875   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:47.876   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:47.876   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:47.876   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:47.876   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:47.876   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:52.868   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:52.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:52.869   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:52.869   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:52.869   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:52.869   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:49:57.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:49:57.872   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:49:57.872   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:49:57.872   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:49:57.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:49:57.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:00.057   STUDIO WM_PAINT timer
+Dec 19, 2025   17:50:00.057   WLOG: 17:50:00.057   EditPlaylist1 1
+Dec 19, 2025   17:50:00.058   AuUnschedule, not playing
+Dec 19, 2025   17:50:00.058   WLOG: 17:50:00.058   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:50:00.058   WLOG: 17:50:00.058   EditPlaylist1 0
+Dec 19, 2025   17:50:00.059   WLOG: 17:50:00.059   EditPlaylist1 2
+Dec 19, 2025   17:50:00.059   AuUnschedule, not playing
+Dec 19, 2025   17:50:00.059   WLOG: 17:50:00.059   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:50:00.059   WLOG: 17:50:00.059   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:50:00.060   WLOG: 17:50:00.060   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:50:00.060   AuUnschedule, not playing
+Dec 19, 2025   17:50:00.060   Starting to refill playlist from event 0
+Dec 19, 2025   17:50:00.062   WLOG: 17:50:00.062   EditPlaylist2 0
+Dec 19, 2025   17:50:00.062   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:50:00.063   STUDIO WM_PAINT done
+Dec 19, 2025   17:50:02.875   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:02.876   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:02.876   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:02.876   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:02.876   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:02.876   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:07.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:07.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:07.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:07.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:07.871   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:07.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:12.869   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:12.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:12.869   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:12.869   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:12.869   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:12.869   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:17.878   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:17.878   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:17.878   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:17.878   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:17.878   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:17.879   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:22.866   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:22.866   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:22.866   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:22.866   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:22.866   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:22.867   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:27.630   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:50:27.630   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:50:27.631   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:50:27.631   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:50:27.631   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:50:27.631   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:50:27.865   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:27.865   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:27.866   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:27.866   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:27.866   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:27.867   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:32.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:32.872   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:32.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:32.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:32.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:32.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:37.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:37.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:37.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:37.872   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:37.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:37.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:42.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:42.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:42.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:42.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:42.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:42.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:47.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:47.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:47.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:47.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:47.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:47.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:52.873   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:52.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:52.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:52.874   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:52.874   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:52.874   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:50:57.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:50:57.872   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:50:57.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:50:57.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:50:57.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:50:57.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:00.026   STUDIO WM_PAINT timer
+Dec 19, 2025   17:51:00.026   WLOG: 17:51:00.026   EditPlaylist1 1
+Dec 19, 2025   17:51:00.027   AuUnschedule, not playing
+Dec 19, 2025   17:51:00.027   WLOG: 17:51:00.027   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:51:00.027   WLOG: 17:51:00.027   EditPlaylist1 0
+Dec 19, 2025   17:51:00.028   WLOG: 17:51:00.027   EditPlaylist1 2
+Dec 19, 2025   17:51:00.028   AuUnschedule, not playing
+Dec 19, 2025   17:51:00.028   WLOG: 17:51:00.028   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:51:00.028   WLOG: 17:51:00.028   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:51:00.029   WLOG: 17:51:00.028   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:51:00.029   AuUnschedule, not playing
+Dec 19, 2025   17:51:00.029   Starting to refill playlist from event 0
+Dec 19, 2025   17:51:00.030   WLOG: 17:51:00.030   EditPlaylist2 0
+Dec 19, 2025   17:51:00.030   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:51:00.031   STUDIO WM_PAINT done
+Dec 19, 2025   17:51:02.869   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:02.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:02.870   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:02.870   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:02.870   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:02.870   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:07.865   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:07.866   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:07.866   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:07.866   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:07.866   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:07.866   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:12.876   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:12.876   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:12.877   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:12.877   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:12.877   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:12.877   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:17.879   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:17.879   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:17.879   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:17.879   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:17.879   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:17.879   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:22.874   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:22.874   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:22.874   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:22.875   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:22.875   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:22.875   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:27.625   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:51:27.625   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:51:27.626   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:51:27.626   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:51:27.626   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:51:27.626   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:51:27.875   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:27.875   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:27.875   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:27.875   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:27.875   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:27.875   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:32.877   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:32.877   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:32.877   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:32.877   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:32.877   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:32.878   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:37.873   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:37.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:37.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:37.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:37.874   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:37.874   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:42.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:42.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:42.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:42.872   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:42.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:42.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:47.869   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:47.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:47.869   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:47.869   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:47.869   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:47.869   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:52.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:52.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:52.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:52.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:52.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:52.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:51:57.873   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:51:57.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:51:57.874   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:51:57.874   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:51:57.874   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:51:57.874   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:00.049   STUDIO WM_PAINT timer
+Dec 19, 2025   17:52:00.049   WLOG: 17:52:00.049   EditPlaylist1 1
+Dec 19, 2025   17:52:00.050   AuUnschedule, not playing
+Dec 19, 2025   17:52:00.050   WLOG: 17:52:00.050   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:52:00.050   WLOG: 17:52:00.050   EditPlaylist1 0
+Dec 19, 2025   17:52:00.051   WLOG: 17:52:00.051   EditPlaylist1 2
+Dec 19, 2025   17:52:00.051   AuUnschedule, not playing
+Dec 19, 2025   17:52:00.051   WLOG: 17:52:00.051   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:52:00.051   WLOG: 17:52:00.051   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:52:00.052   WLOG: 17:52:00.052   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:52:00.052   AuUnschedule, not playing
+Dec 19, 2025   17:52:00.052   Starting to refill playlist from event 0
+Dec 19, 2025   17:52:00.053   WLOG: 17:52:00.053   EditPlaylist2 0
+Dec 19, 2025   17:52:00.053   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:52:00.054   STUDIO WM_PAINT done
+Dec 19, 2025   17:52:02.874   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:02.874   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:02.874   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:02.875   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:02.875   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:02.875   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:07.878   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:07.879   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:07.879   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:07.879   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:07.879   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:07.879   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:12.869   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:12.869   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:12.870   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:12.870   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:12.870   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:12.870   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:17.876   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:17.876   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:17.876   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:17.876   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:17.876   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:17.877   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:22.867   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:22.867   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:22.868   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:22.868   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:22.868   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:22.868   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:27.624   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:52:27.625   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:52:27.625   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:52:27.625   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:52:27.625   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:52:27.625   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:52:27.875   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:27.875   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:27.875   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:27.875   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:27.875   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:27.875   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:32.875   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:32.875   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:32.876   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:32.876   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:32.876   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:32.876   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:37.865   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:37.865   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:37.865   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:37.865   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:37.866   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:37.866   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:42.878   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:42.878   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:42.878   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:42.878   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:42.878   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:42.879   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:47.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:47.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:47.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:47.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:47.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:47.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:52.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:52.872   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:52.872   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:52.872   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:52.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:52.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:52:57.871   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:52:57.871   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:52:57.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:52:57.872   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:52:57.872   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:52:57.872   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:00.000   STUDIO WM_PAINT timer
+Dec 19, 2025   17:53:00.001   WLOG: 17:53:00.000   EditPlaylist1 1
+Dec 19, 2025   17:53:00.001   AuUnschedule, not playing
+Dec 19, 2025   17:53:00.001   WLOG: 17:53:00.001   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:53:00.002   WLOG: 17:53:00.002   EditPlaylist1 0
+Dec 19, 2025   17:53:00.002   WLOG: 17:53:00.002   EditPlaylist1 2
+Dec 19, 2025   17:53:00.002   AuUnschedule, not playing
+Dec 19, 2025   17:53:00.003   WLOG: 17:53:00.002   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:53:00.003   WLOG: 17:53:00.003   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:53:00.003   WLOG: 17:53:00.003   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:53:00.003   AuUnschedule, not playing
+Dec 19, 2025   17:53:00.004   Starting to refill playlist from event 0
+Dec 19, 2025   17:53:00.004   WLOG: 17:53:00.004   EditPlaylist2 0
+Dec 19, 2025   17:53:00.004   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:53:00.004   STUDIO WM_PAINT done
+Dec 19, 2025   17:53:02.877   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:02.877   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:02.877   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:02.878   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:02.878   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:02.878   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:07.867   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:07.868   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:07.868   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:07.868   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:07.868   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:07.868   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:12.873   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:12.874   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:12.874   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:12.874   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:12.874   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:12.874   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:17.874   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:17.875   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:17.875   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:17.875   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:17.875   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:17.875   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:22.870   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:22.870   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:22.871   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:22.871   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:22.871   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:22.871   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:27.616   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:53:27.616   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:53:27.617   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:53:27.617   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:53:27.617   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:53:27.617   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:53:27.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:27.872   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:27.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:27.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:27.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:27.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:32.879   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:32.879   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:32.879   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:32.879   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:32.880   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:32.880   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:37.872   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:37.873   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:37.873   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:37.873   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:37.873   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:37.873   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:42.875   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:42.875   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:42.875   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:42.875   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:42.875   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:42.876   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:47.875   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:47.875   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:47.875   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:47.876   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:47.876   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:47.876   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:52.881   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:52.882   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:52.882   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:52.882   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:52.882   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:52.882   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:53:57.891   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:53:57.891   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:53:57.892   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:53:57.892   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:53:57.892   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:53:57.892   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:00.031   STUDIO WM_PAINT timer
+Dec 19, 2025   17:54:00.032   WLOG: 17:54:00.032   EditPlaylist1 1
+Dec 19, 2025   17:54:00.032   AuUnschedule, not playing
+Dec 19, 2025   17:54:00.032   WLOG: 17:54:00.032   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:54:00.033   WLOG: 17:54:00.033   EditPlaylist1 0
+Dec 19, 2025   17:54:00.033   WLOG: 17:54:00.033   EditPlaylist1 2
+Dec 19, 2025   17:54:00.033   AuUnschedule, not playing
+Dec 19, 2025   17:54:00.033   WLOG: 17:54:00.033   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:54:00.034   WLOG: 17:54:00.034   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:54:00.034   WLOG: 17:54:00.034   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:54:00.034   AuUnschedule, not playing
+Dec 19, 2025   17:54:00.034   Starting to refill playlist from event 0
+Dec 19, 2025   17:54:00.035   WLOG: 17:54:00.034   EditPlaylist2 0
+Dec 19, 2025   17:54:00.035   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:54:00.035   STUDIO WM_PAINT done
+Dec 19, 2025   17:54:02.909   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:02.910   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:02.910   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:02.910   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:02.910   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:02.910   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:07.906   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:07.906   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:07.907   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:07.907   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:07.907   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:07.907   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:12.900   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:12.900   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:12.900   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:12.900   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:12.900   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:12.901   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:17.902   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:17.902   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:17.902   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:17.902   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:17.903   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:17.903   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:22.907   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:22.908   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:22.908   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:22.908   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:22.908   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:22.908   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:27.618   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:54:27.619   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:54:27.620   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:54:27.620   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:54:27.620   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:54:27.620   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:54:27.903   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:27.903   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:27.904   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:27.904   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:27.904   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:27.904   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:32.907   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:32.908   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:32.908   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:32.908   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:32.908   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:32.908   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:37.906   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:37.906   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:37.906   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:37.906   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:37.907   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:37.907   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:42.908   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:42.908   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:42.908   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:42.908   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:42.908   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:42.908   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:47.901   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:47.901   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:47.901   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:47.902   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:47.902   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:47.902   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:52.910   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:52.911   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:52.911   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:52.911   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:52.911   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:52.911   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:54:57.898   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:54:57.898   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:54:57.898   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:54:57.899   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:54:57.899   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:54:57.899   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:00.033   STUDIO WM_PAINT timer
+Dec 19, 2025   17:55:00.034   WLOG: 17:55:00.034   EditPlaylist1 1
+Dec 19, 2025   17:55:00.034   AuUnschedule, not playing
+Dec 19, 2025   17:55:00.034   WLOG: 17:55:00.034   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:55:00.035   WLOG: 17:55:00.035   EditPlaylist1 0
+Dec 19, 2025   17:55:00.035   WLOG: 17:55:00.035   EditPlaylist1 2
+Dec 19, 2025   17:55:00.035   AuUnschedule, not playing
+Dec 19, 2025   17:55:00.035   WLOG: 17:55:00.035   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:55:00.036   WLOG: 17:55:00.036   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:55:00.036   WLOG: 17:55:00.036   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:55:00.036   AuUnschedule, not playing
+Dec 19, 2025   17:55:00.036   Starting to refill playlist from event 0
+Dec 19, 2025   17:55:00.036   WLOG: 17:55:00.036   EditPlaylist2 0
+Dec 19, 2025   17:55:00.037   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:55:00.037   STUDIO WM_PAINT done
+Dec 19, 2025   17:55:02.900   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:02.900   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:02.900   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:02.900   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:02.900   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:02.901   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:07.906   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:07.906   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:07.906   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:07.906   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:07.906   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:07.906   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:12.899   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:12.899   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:12.899   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:12.900   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:12.900   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:12.900   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:17.904   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:17.904   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:17.905   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:17.905   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:17.905   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:17.905   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:22.903   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:22.903   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:22.903   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:22.903   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:22.903   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:22.904   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:27.615   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:55:27.616   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:55:27.616   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:55:27.617   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:55:27.617   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:55:27.617   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:55:27.901   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:27.901   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:27.901   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:27.901   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:27.901   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:27.901   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:32.910   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:32.911   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:32.911   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:32.911   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:32.911   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:32.911   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:37.901   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:37.902   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:37.902   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:37.902   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:37.902   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:37.902   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:42.910   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:42.911   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:42.911   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:42.911   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:42.911   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:42.911   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:47.909   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:47.909   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:47.909   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:47.910   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:47.910   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:47.910   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:52.905   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:52.905   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:52.905   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:52.905   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:52.905   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:52.905   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:55:57.897   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:55:57.897   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:55:57.897   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:55:57.897   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:55:57.897   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:55:57.898   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:00.034   STUDIO WM_PAINT timer
+Dec 19, 2025   17:56:00.034   WLOG: 17:56:00.034   EditPlaylist1 1
+Dec 19, 2025   17:56:00.034   AuUnschedule, not playing
+Dec 19, 2025   17:56:00.034   WLOG: 17:56:00.034   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:56:00.035   WLOG: 17:56:00.034   EditPlaylist1 0
+Dec 19, 2025   17:56:00.035   WLOG: 17:56:00.035   EditPlaylist1 2
+Dec 19, 2025   17:56:00.035   AuUnschedule, not playing
+Dec 19, 2025   17:56:00.035   WLOG: 17:56:00.035   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:56:00.036   WLOG: 17:56:00.036   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:56:00.036   WLOG: 17:56:00.036   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:56:00.036   AuUnschedule, not playing
+Dec 19, 2025   17:56:00.036   Starting to refill playlist from event 0
+Dec 19, 2025   17:56:00.037   WLOG: 17:56:00.036   EditPlaylist2 0
+Dec 19, 2025   17:56:00.037   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:56:00.037   STUDIO WM_PAINT done
+Dec 19, 2025   17:56:02.903   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:02.903   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:02.903   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:02.903   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:02.903   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:02.903   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:07.899   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:07.900   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:07.900   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:07.900   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:07.900   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:07.900   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:12.910   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:12.910   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:12.911   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:12.911   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:12.911   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:12.911   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:17.903   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:17.904   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:17.904   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:17.904   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:17.904   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:17.904   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:22.909   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:22.909   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:22.910   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:22.910   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:22.910   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:22.910   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:27.618   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:56:27.619   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:56:27.619   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:56:27.620   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:56:27.620   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:56:27.620   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:56:27.904   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:27.904   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:27.905   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:27.905   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:27.905   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:27.905   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:32.908   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:32.908   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:32.908   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:32.908   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:32.909   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:32.909   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:37.896   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:37.896   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:37.896   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:37.896   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:37.897   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:37.897   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:42.900   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:42.900   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:42.901   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:42.901   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:42.901   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:42.901   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:47.902   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:47.902   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:47.902   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:47.902   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:47.902   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:47.902   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:52.903   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:52.904   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:52.904   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:52.904   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:52.904   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:52.904   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:56:57.899   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:56:57.899   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:56:57.899   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:56:57.899   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:56:57.899   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:56:57.901   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:00.052   STUDIO WM_PAINT timer
+Dec 19, 2025   17:57:00.052   WLOG: 17:57:00.052   EditPlaylist1 1
+Dec 19, 2025   17:57:00.053   AuUnschedule, not playing
+Dec 19, 2025   17:57:00.053   WLOG: 17:57:00.053   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:57:00.053   WLOG: 17:57:00.053   EditPlaylist1 0
+Dec 19, 2025   17:57:00.054   WLOG: 17:57:00.054   EditPlaylist1 2
+Dec 19, 2025   17:57:00.054   AuUnschedule, not playing
+Dec 19, 2025   17:57:00.054   WLOG: 17:57:00.054   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:57:00.054   WLOG: 17:57:00.054   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:57:00.055   WLOG: 17:57:00.055   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:57:00.055   AuUnschedule, not playing
+Dec 19, 2025   17:57:00.055   Starting to refill playlist from event 0
+Dec 19, 2025   17:57:00.055   WLOG: 17:57:00.055   EditPlaylist2 0
+Dec 19, 2025   17:57:00.055   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:57:00.056   STUDIO WM_PAINT done
+Dec 19, 2025   17:57:02.909   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:02.909   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:02.910   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:02.910   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:02.910   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:02.910   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:07.906   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:07.907   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:07.907   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:07.907   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:07.907   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:07.907   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:12.912   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:12.912   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:12.912   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:12.912   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:12.913   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:12.913   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:17.916   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:17.916   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:17.916   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:17.916   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:17.916   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:17.916   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:22.938   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:22.939   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:22.939   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:22.939   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:22.939   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:22.939   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:27.618   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:57:27.619   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:57:27.619   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:57:27.619   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:57:27.620   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:57:27.620   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:57:27.935   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:27.935   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:27.935   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:27.935   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:27.935   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:27.936   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:32.955   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:32.956   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:32.956   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:32.956   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:32.956   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:32.956   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:37.955   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:37.955   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:37.955   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:37.956   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:37.956   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:37.956   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:42.953   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:42.953   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:42.953   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:42.953   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:42.953   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:42.953   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:47.953   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:47.954   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:47.954   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:47.954   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:47.954   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:47.954   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:52.951   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:52.951   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:52.951   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:52.952   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:52.952   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:52.952   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:57:57.955   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:57:57.955   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:57:57.955   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:57:57.955   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:57:57.955   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:57:57.955   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:58:00.043   STUDIO WM_PAINT timer
+Dec 19, 2025   17:58:00.043   WLOG: 17:58:00.043   EditPlaylist1 1
+Dec 19, 2025   17:58:00.044   AuUnschedule, not playing
+Dec 19, 2025   17:58:00.044   WLOG: 17:58:00.044   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:58:00.045   WLOG: 17:58:00.045   EditPlaylist1 0
+Dec 19, 2025   17:58:00.046   WLOG: 17:58:00.045   EditPlaylist1 2
+Dec 19, 2025   17:58:00.046   AuUnschedule, not playing
+Dec 19, 2025   17:58:00.046   WLOG: 17:58:00.046   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:58:00.047   WLOG: 17:58:00.047   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:58:00.048   WLOG: 17:58:00.047   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:58:00.048   AuUnschedule, not playing
+Dec 19, 2025   17:58:00.048   Starting to refill playlist from event 0
+Dec 19, 2025   17:58:00.049   WLOG: 17:58:00.048   EditPlaylist2 0
+Dec 19, 2025   17:58:00.049   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:58:00.050   STUDIO WM_PAINT done
+Dec 19, 2025   17:58:02.953   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:58:02.953   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:58:02.953   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:58:02.954   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:58:02.954   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:58:02.954   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:58:07.950   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:58:07.950   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:58:07.950   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:58:07.950   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:58:07.950   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:58:07.951   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:58:12.953   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:58:12.953   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:58:12.953   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:58:12.953   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:58:12.953   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:58:12.954   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:58:17.951   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:58:17.951   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:58:17.951   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:58:17.951   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:58:17.952   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:58:17.952   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:58:22.948   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:58:22.948   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:58:22.948   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:58:22.948   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:58:22.949   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:58:22.949   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:58:27.616   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:58:27.617   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:58:27.617   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:58:27.617   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:58:27.618   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:58:27.618   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:58:27.945   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:58:27.945   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:58:27.945   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:58:27.945   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:58:27.945   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:58:27.946   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:58:32.945   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:58:32.945   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:58:32.945   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:58:32.945   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:58:32.945   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:58:32.945   STUDIO WM_TIMER 5s timer end
+Dec 30, 2025   11:12:08.434   WLOG: 11:12:08.430   LOG: Qnet started
+Dec 30, 2025   11:12:08.481   WLOG: 11:12:08.481   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+Dec 30, 2025   11:12:08.482   WLOG: 11:12:08.482   Error loading C:\Qnet\Data\LastPlay.txt
+Dec 30, 2025   11:12:08.511   WLOG: 11:12:08.511   0 of 0 songs found
+Dec 30, 2025   11:12:10.058   Block2Playlist db = 2ac2358, v = 0, rec = 0
+Dec 30, 2025   11:12:10.058   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 0);
+Dec 30, 2025   11:12:10.058   Block2Playlist db = 2ac2358, v = 0, rec = 1
+Dec 30, 2025   11:12:10.058   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 1);
+Dec 30, 2025   11:12:10.058   Block2Playlist db = 2ac2358, v = 0, rec = 2
+Dec 30, 2025   11:12:10.058   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 2);
+Dec 30, 2025   11:12:10.058   Block2Playlist db = 2ac2358, v = 0, rec = 3
+Dec 30, 2025   11:12:10.058   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 3);
+Dec 30, 2025   11:12:10.058   Block2Playlist db = 2ac2358, v = 0, rec = 4
+Dec 30, 2025   11:12:10.058   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 4);
+Dec 30, 2025   11:12:10.058   Block2Playlist db = 2ac2358, v = 0, rec = 5
+Dec 30, 2025   11:12:10.059   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 5);
+Dec 30, 2025   11:12:10.059   Block2Playlist db = 2ac2358, v = 0, rec = 6
+Dec 30, 2025   11:12:10.059   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 6);
+Dec 30, 2025   11:12:10.059   Block2Playlist db = 2ac2358, v = 0, rec = 7
+Dec 30, 2025   11:12:10.059   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 7);
+Dec 30, 2025   11:12:10.059   Block2Playlist db = 2ac2358, v = 0, rec = 8
+Dec 30, 2025   11:12:10.059   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 8);
+Dec 30, 2025   11:12:10.059   Block2Playlist db = 2ac2358, v = 0, rec = 9
+Dec 30, 2025   11:12:10.060   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 9);
+Dec 30, 2025   11:12:10.060   Block2Playlist db = 2ac2358, v = 0, rec = 10
+Dec 30, 2025   11:12:10.060   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 10);
+Dec 30, 2025   11:12:10.060   Block2Playlist db = 2ac2358, v = 0, rec = 11
+Dec 30, 2025   11:12:10.060   event->GetDBFromRecord(block = 2ac2358, blockview = 0, blockrecord = 11);
+Dec 30, 2025   11:12:10.084   Pcx DLL not found
+Dec 30, 2025   11:12:10.112   WLOG: 11:12:10.112   Qnet Studio Version 1.70, Jul 16 2002
+Dec 30, 2025   11:12:10.113   WLOG: 11:12:10.113   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+Dec 30, 2025   11:12:10.114   WLOG: 11:12:10.114   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+Dec 30, 2025   11:12:10.114   WLOG: 11:12:10.114   Operating System is Windows NT, 6.2.9200
+Dec 30, 2025   11:12:10.115   WLOG: 11:12:10.114   Physical memory 2047 MB, available for page file 4095 MB
+Dec 30, 2025   11:12:10.118   WLOG: 11:12:10.118   ERR: The program has been unexpectedly shut down
+Dec 30, 2025   11:12:10.118   WLOG: 11:12:10.118   EditPlaylist1 1
+Dec 30, 2025   11:12:10.118   AuUnschedule, not playing
+Dec 30, 2025   11:12:10.118   WLOG: 11:12:10.118   EditPlaylist2b 1, return 0
+Dec 30, 2025   11:12:10.119   WLOG: 11:12:10.119   EditPlaylist1 0
+Dec 30, 2025   11:12:10.119   WLOG: 11:12:10.119   EditPlaylist1 2
+Dec 30, 2025   11:12:10.120   AuUnschedule, not playing
+Dec 30, 2025   11:12:10.120   WLOG: 11:12:10.120   EditPlaylist2b 2, return 0
+Dec 30, 2025   11:12:10.120   WLOG: 11:12:10.120   SONGSBUFFER 0 Reset
+Dec 30, 2025   11:12:10.121   WLOG: 11:12:10.121   SONGSBUFFER 0 Reset
+Dec 30, 2025   11:12:10.121   AuUnschedule, not playing
+Dec 30, 2025   11:12:10.121   Starting to refill playlist from event 0
+Dec 30, 2025   11:12:10.123   WLOG: 11:12:10.122   EditPlaylist2 0
+Dec 30, 2025   11:12:10.123   WLOG: 11:12:10.123   Auto delete processing C:\Qnet\News
+Dec 30, 2025   11:12:10.124   WLOG: 11:12:10.124   Auto delete processing C:\Qnet\Reports
+Dec 30, 2025   11:12:10.124   WLOG: 11:12:10.124   Deleting old files in C:\Qnet\Logs\Studio.wrk
+Dec 30, 2025   11:12:10.183   STUDIO WM_PAINT timer
+Dec 30, 2025   11:12:10.183   STUDIO WM_PAINT FindPlaylistByTime
+Dec 30, 2025   11:12:10.183   STUDIO WM_PAINT done
+Dec 30, 2025   11:12:15.144   STUDIO WM_TIMER LoadDataBases
+Dec 30, 2025   11:12:15.145   STUDIO WM_TIMER CheckRxdir
+Dec 30, 2025   11:12:15.145   STUDIO WM_TIMER CheckPlaylistChange
+Dec 30, 2025   11:12:15.145   STUDIO WM_TIMER FillPlayList
+Dec 30, 2025   11:12:15.145   STUDIO WM_TIMER Check free space
+Dec 30, 2025   11:12:15.145   STUDIO WM_TIMER 5s timer end

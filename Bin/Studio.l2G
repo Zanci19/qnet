@@ -1,0 +1,40 @@
+Dec 19, 2025   17:28:50.162   STUDIO WM_TIMER Save Playlist
+Dec 19, 2025   17:28:50.163   STUDIO WM_TIMER Save Studio.stt
+Dec 19, 2025   17:28:50.164   STUDIO WM_TIMER Save sacks
+Dec 19, 2025   17:28:50.164   STUDIO WM_TIMER Save selector
+Dec 19, 2025   17:28:50.164   STUDIO WM_TIMER Sacks saved
+Dec 19, 2025   17:28:50.164   STUDIO WM_TIMER PeriodicExpireRadar
+Dec 19, 2025   17:28:50.194   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:28:50.194   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:28:50.194   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:28:50.194   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:28:50.194   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:28:50.194   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:28:55.201   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:28:55.201   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:28:55.201   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:28:55.201   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:28:55.201   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:28:55.202   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:29:00.011   STUDIO WM_PAINT timer
+Dec 19, 2025   17:29:00.012   WLOG: 17:29:00.012   EditPlaylist1 1
+Dec 19, 2025   17:29:00.012   AuUnschedule, not playing
+Dec 19, 2025   17:29:00.012   WLOG: 17:29:00.012   EditPlaylist2b 1, return 0
+Dec 19, 2025   17:29:00.012   WLOG: 17:29:00.012   EditPlaylist1 0
+Dec 19, 2025   17:29:00.013   WLOG: 17:29:00.013   EditPlaylist1 2
+Dec 19, 2025   17:29:00.013   AuUnschedule, not playing
+Dec 19, 2025   17:29:00.013   WLOG: 17:29:00.013   EditPlaylist2b 2, return 0
+Dec 19, 2025   17:29:00.014   WLOG: 17:29:00.013   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:29:00.014   WLOG: 17:29:00.014   SONGSBUFFER 0 Reset
+Dec 19, 2025   17:29:00.014   AuUnschedule, not playing
+Dec 19, 2025   17:29:00.014   Starting to refill playlist from event 0
+Dec 19, 2025   17:29:00.015   WLOG: 17:29:00.015   EditPlaylist2 0
+Dec 19, 2025   17:29:00.016   STUDIO WM_PAINT FindPlaylistByTime
+Dec 19, 2025   17:29:00.016   STUDIO WM_PAINT done
+Dec 19, 2025   17:29:00.199   STUDIO WM_TIMER LoadDataBases
+Dec 19, 2025   17:29:00.199   STUDIO WM_TIMER CheckRxdir
+Dec 19, 2025   17:29:00.199   STUDIO WM_TIMER CheckPlaylistChange
+Dec 19, 2025   17:29:00.199   STUDIO WM_TIMER FillPlayList
+Dec 19, 2025   17:29:00.199   STUDIO WM_TIMER Check free space
+Dec 19, 2025   17:29:00.199   STUDIO WM_TIMER 5s timer end
+Dec 19, 2025   17:29:00.610   WLOG: 17:29:00.610   LOG: Qnet terminated

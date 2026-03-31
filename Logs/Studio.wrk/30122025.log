@@ -1,0 +1,927 @@
+11:12:08.430   LOG: Qnet started
+11:12:08.481   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+11:12:08.482   Error loading C:\Qnet\Data\LastPlay.txt
+11:12:08.511   0 of 0 songs found
+11:12:10.112   Qnet Studio Version 1.70, Jul 16 2002
+11:12:10.113   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+11:12:10.114   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+11:12:10.114   Operating System is Windows NT, 6.2.9200
+11:12:10.114   Physical memory 2047 MB, available for page file 4095 MB
+11:12:10.118   ERR: The program has been unexpectedly shut down
+11:12:10.118   EditPlaylist1 1
+11:12:10.118   EditPlaylist2b 1, return 0
+11:12:10.119   EditPlaylist1 0
+11:12:10.119   EditPlaylist1 2
+11:12:10.120   EditPlaylist2b 2, return 0
+11:12:10.120   SONGSBUFFER 0 Reset
+11:12:10.121   SONGSBUFFER 0 Reset
+11:12:10.122   EditPlaylist2 0
+11:12:10.123   Auto delete processing C:\Qnet\News
+11:12:10.124   Auto delete processing C:\Qnet\Reports
+11:12:10.124   Deleting old files in C:\Qnet\Logs\Studio.wrk
+11:12:35.566   LOG: Qnet terminated
+11:30:50.794   LOG: Qnet started
+11:30:50.840   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+11:30:50.841   Error loading C:\Qnet\Data\LastPlay.txt
+11:30:50.873   0 of 0 songs found
+11:30:52.512   Qnet Studio Version 1.70, Jul 16 2002
+11:30:52.513   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+11:30:52.515   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+11:30:52.515   Operating System is Windows NT, 6.2.9200
+11:30:52.516   Physical memory 2047 MB, available for page file 4095 MB
+11:30:52.520   EditPlaylist1 1
+11:30:52.520   EditPlaylist2b 1, return 0
+11:30:52.521   EditPlaylist1 0
+11:30:52.522   EditPlaylist1 2
+11:30:52.522   EditPlaylist2b 2, return 0
+11:30:52.523   SONGSBUFFER 0 Reset
+11:30:52.524   SONGSBUFFER 0 Reset
+11:30:52.525   EditPlaylist2 0
+11:30:52.526   Auto delete processing C:\Qnet\News
+11:30:52.527   Auto delete processing C:\Qnet\Reports
+11:30:52.528   Deleting old files in C:\Qnet\Logs\Studio.wrk
+11:30:53.759   LOG: All ended (Panic button pressed)
+11:30:53.763   Changing to manual mode
+11:30:53.764   EditPlaylist1 1
+11:30:53.764   EditPlaylist2b 1, return 0
+11:30:53.765   EditPlaylist1 0
+11:30:53.765   EditPlaylist1 2
+11:30:53.766   EditPlaylist2b 2, return 0
+11:30:53.767   SONGSBUFFER 0 Reset
+11:30:53.768   SONGSBUFFER 0 Reset
+11:30:53.770   EditPlaylist2 0
+11:30:53.771   EditPlaylist1 1
+11:30:53.771   EditPlaylist2b 1, return 0
+11:30:53.772   EditPlaylist1 0
+11:30:53.773   EditPlaylist1 2
+11:30:53.774   EditPlaylist2b 2, return 0
+11:30:53.774   SONGSBUFFER 0 Reset
+11:30:53.775   SONGSBUFFER 0 Reset
+11:30:53.778   EditPlaylist2 0
+11:31:00.006   EditPlaylist1 1
+11:31:00.007   EditPlaylist2b 1, return 0
+11:31:00.008   EditPlaylist1 0
+11:31:00.008   EditPlaylist1 2
+11:31:00.011   EditPlaylist2b 2, return 0
+11:31:00.011   SONGSBUFFER 0 Reset
+11:31:00.012   SONGSBUFFER 0 Reset
+11:31:00.016   EditPlaylist2 0
+11:32:00.051   EditPlaylist1 1
+11:32:00.052   EditPlaylist2b 1, return 0
+11:32:00.052   EditPlaylist1 0
+11:32:00.053   EditPlaylist1 2
+11:32:00.054   EditPlaylist2b 2, return 0
+11:32:00.055   SONGSBUFFER 0 Reset
+11:32:00.057   SONGSBUFFER 0 Reset
+11:32:00.059   EditPlaylist2 0
+11:32:33.845   LOG: Qnet terminated
+12:02:07.837   LOG: Qnet started
+12:02:07.894   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+12:02:07.895   Error loading C:\Qnet\Data\LastPlay.txt
+12:02:07.966   0 of 0 songs found
+12:02:09.600   Qnet Studio Version 1.70, Jul 16 2002
+12:02:09.601   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+12:02:09.602   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+12:02:09.603   Operating System is Windows NT, 6.2.9200
+12:02:09.603   Physical memory 2047 MB, available for page file 4095 MB
+12:02:09.606   EditPlaylist1 1
+12:02:09.607   EditPlaylist2b 1, return 0
+12:02:09.607   EditPlaylist1 0
+12:02:09.608   EditPlaylist1 2
+12:02:09.611   EditPlaylist2b 2, return 0
+12:02:09.611   SONGSBUFFER 0 Reset
+12:02:09.612   SONGSBUFFER 0 Reset
+12:02:09.614   EditPlaylist2 0
+12:02:09.615   Auto delete processing C:\Qnet\News
+12:02:09.617   Auto delete processing C:\Qnet\Reports
+12:02:09.619   Deleting old files in C:\Qnet\Logs\Studio.wrk
+12:02:09.661   EditPlaylist1 1
+12:02:09.665   EditPlaylist2b 1, return 0
+12:02:09.666   EditPlaylist1 0
+12:02:09.670   EditPlaylist1 2
+12:02:09.673   EditPlaylist2b 2, return 0
+12:02:09.674   SONGSBUFFER 0 Reset
+12:02:09.675   SONGSBUFFER 0 Reset
+12:02:09.677   EditPlaylist2 0
+12:02:54.056   LOG: Qnet terminated
+12:14:55.891   LOG: Qnet started
+12:14:55.932   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+12:14:55.933   Error loading C:\Qnet\Data\LastPlay.txt
+12:14:55.967   0 of 0 songs found
+12:14:57.613   Qnet Studio Version 1.70, Jul 16 2002
+12:14:57.614   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+12:14:57.615   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+12:14:57.615   Operating System is Windows NT, 6.2.9200
+12:14:57.616   Physical memory 2047 MB, available for page file 4095 MB
+12:14:57.618   EditPlaylist1 1
+12:14:57.619   EditPlaylist2b 1, return 0
+12:14:57.619   EditPlaylist1 0
+12:14:57.620   EditPlaylist1 2
+12:14:57.621   EditPlaylist2b 2, return 0
+12:14:57.621   SONGSBUFFER 0 Reset
+12:14:57.622   SONGSBUFFER 0 Reset
+12:14:57.624   EditPlaylist2 0
+12:14:57.625   Auto delete processing C:\Qnet\News
+12:14:57.626   Auto delete processing C:\Qnet\Reports
+12:14:57.627   Deleting old files in C:\Qnet\Logs\Studio.wrk
+12:15:00.053   EditPlaylist1 1
+12:15:00.054   EditPlaylist2b 1, return 0
+12:15:00.055   EditPlaylist1 0
+12:15:00.056   EditPlaylist1 2
+12:15:00.058   EditPlaylist2b 2, return 0
+12:15:00.059   SONGSBUFFER 0 Reset
+12:15:00.060   SONGSBUFFER 0 Reset
+12:15:00.063   EditPlaylist2 0
+12:15:01.219   LOG: Qnet terminated
+12:16:49.849   LOG: Qnet started
+12:16:49.888   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+12:16:49.889   Error loading C:\Qnet\Data\LastPlay.txt
+12:16:49.926   0 of 0 songs found
+12:16:51.611   Qnet Studio Version 1.70, Jul 16 2002
+12:16:51.612   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+12:16:51.613   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+12:16:51.614   Operating System is Windows NT, 6.2.9200
+12:16:51.615   Physical memory 2047 MB, available for page file 4095 MB
+12:16:51.617   EditPlaylist1 1
+12:16:51.618   EditPlaylist2b 1, return 0
+12:16:51.619   EditPlaylist1 0
+12:16:51.620   EditPlaylist1 2
+12:16:51.621   EditPlaylist2b 2, return 0
+12:16:51.622   SONGSBUFFER 0 Reset
+12:16:51.623   SONGSBUFFER 0 Reset
+12:16:51.626   EditPlaylist2 0
+12:16:51.627   Auto delete processing C:\Qnet\News
+12:16:51.629   Auto delete processing C:\Qnet\Reports
+12:16:51.631   Deleting old files in C:\Qnet\Logs\Studio.wrk
+12:16:54.498   LOG: Qnet terminated
+12:19:15.514   LOG: Qnet started
+12:19:15.540   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+12:19:15.541   Error loading C:\Qnet\Data\LastPlay.txt
+12:19:15.572   0 of 0 songs found
+12:19:17.174   Qnet Studio Version 1.70, Jul 16 2002
+12:19:17.174   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+12:19:17.175   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+12:19:17.176   Operating System is Windows NT, 6.2.9200
+12:19:17.176   Physical memory 2047 MB, available for page file 4095 MB
+12:19:17.178   EditPlaylist1 1
+12:19:17.179   EditPlaylist2b 1, return 0
+12:19:17.179   EditPlaylist1 0
+12:19:17.180   EditPlaylist1 2
+12:19:17.181   EditPlaylist2b 2, return 0
+12:19:17.182   SONGSBUFFER 0 Reset
+12:19:17.182   SONGSBUFFER 0 Reset
+12:19:17.184   EditPlaylist2 0
+12:19:17.185   Auto delete processing C:\Qnet\News
+12:19:17.186   Auto delete processing C:\Qnet\Reports
+12:19:17.187   Deleting old files in C:\Qnet\Logs\Studio.wrk
+12:19:17.253   EditPlaylist1 1
+12:19:17.253   EditPlaylist2b 1, return 0
+12:19:17.254   EditPlaylist1 0
+12:19:17.254   EditPlaylist1 2
+12:19:17.255   EditPlaylist2b 2, return 0
+12:19:17.256   SONGSBUFFER 0 Reset
+12:19:17.257   SONGSBUFFER 0 Reset
+12:19:17.259   EditPlaylist2 0
+12:19:19.046   LOG: Qnet terminated
+12:28:19.848   LOG: Qnet started
+12:28:19.881   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+12:28:19.882   Error loading C:\Qnet\Data\LastPlay.txt
+12:28:19.914   0 of 0 songs found
+12:28:21.516   Qnet Studio Version 1.70, Jul 16 2002
+12:28:21.517   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+12:28:21.517   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+12:28:21.518   Operating System is Windows NT, 6.2.9200
+12:28:21.518   Physical memory 2047 MB, available for page file 4095 MB
+12:28:21.521   EditPlaylist1 1
+12:28:21.521   EditPlaylist2b 1, return 0
+12:28:21.522   EditPlaylist1 0
+12:28:21.523   EditPlaylist1 2
+12:28:21.524   EditPlaylist2b 2, return 0
+12:28:21.524   SONGSBUFFER 0 Reset
+12:28:21.525   SONGSBUFFER 0 Reset
+12:28:21.527   EditPlaylist2 0
+12:28:21.528   Auto delete processing C:\Qnet\News
+12:28:21.529   Auto delete processing C:\Qnet\Reports
+12:28:21.530   Deleting old files in C:\Qnet\Logs\Studio.wrk
+12:28:21.567   EditPlaylist1 1
+12:28:21.568   EditPlaylist2b 1, return 0
+12:28:21.569   EditPlaylist1 0
+12:28:21.569   EditPlaylist1 2
+12:28:21.570   EditPlaylist2b 2, return 0
+12:28:21.571   SONGSBUFFER 0 Reset
+12:28:21.571   SONGSBUFFER 0 Reset
+12:28:21.573   EditPlaylist2 0
+12:28:29.355   LOG: Qnet terminated
+0:00:00.094   LOG: Qnet started
+0:00:00.125   Comments integration database C:\Qnet\Data\Songs-comments.db not found
+0:00:00.125   Error loading C:\Qnet\Data\LastPlay.txt
+0:00:00.141   0 of 0 songs found
+0:00:01.734   Qnet Studio Version 1.70, Jul 16 2002
+0:00:01.734   Main device is Speakers (Realtek(R) Audio) (DirectSound)
+0:00:01.734   Prelistening device is Speakers (Realtek(R) Audio) (Wave)
+0:00:01.734   Operating System is Windows NT, 6.2.9200
+0:00:01.734   Physical memory 2047 MB, available for page file 4095 MB
+0:00:01.734   EditPlaylist1 1
+0:00:01.734   EditPlaylist2b 1, return 0
+0:00:01.734   EditPlaylist1 0
+0:00:01.750   EditPlaylist1 2
+0:00:01.750   EditPlaylist2b 2, return 0
+0:00:01.750   SONGSBUFFER 0 Reset
+0:00:01.750   SONGSBUFFER 0 Reset
+0:00:01.750   EditPlaylist2 0
+0:00:01.750   Auto delete processing C:\Qnet\News
+0:00:01.750   Auto delete processing C:\Qnet\Reports
+0:00:01.750   Deleting old files in C:\Qnet\Logs\Studio.wrk
+0:00:01.797   EditPlaylist1 1
+0:00:01.797   EditPlaylist2b 1, return 0
+0:00:01.797   EditPlaylist1 0
+0:00:01.797   EditPlaylist1 2
+0:00:01.797   EditPlaylist2b 2, return 0
+0:00:01.797   SONGSBUFFER 0 Reset
+0:00:01.797   SONGSBUFFER 0 Reset
+0:00:01.797   EditPlaylist2 0
+0:01:00.047   EditPlaylist1 1
+0:01:00.047   EditPlaylist2b 1, return 0
+0:01:00.047   EditPlaylist1 0
+0:01:00.047   EditPlaylist1 2
+0:01:00.047   EditPlaylist2b 2, return 0
+0:01:00.047   SONGSBUFFER 0 Reset
+0:01:00.047   SONGSBUFFER 0 Reset
+0:01:00.047   EditPlaylist2 0
+0:01:31.766   Modifying settings
+0:02:00.000   EditPlaylist1 1
+0:02:00.000   EditPlaylist2b 1, return 0
+0:02:00.000   EditPlaylist1 0
+0:02:00.000   EditPlaylist1 2
+0:02:00.000   EditPlaylist2b 2, return 0
+0:02:00.000   SONGSBUFFER 0 Reset
+0:02:00.000   SONGSBUFFER 0 Reset
+0:02:00.000   EditPlaylist2 0
+0:02:06.297   Settings done
+0:02:17.016   Modifying settings
+0:03:00.016   EditPlaylist1 1
+0:03:00.016   EditPlaylist2b 1, return 0
+0:03:00.016   EditPlaylist1 0
+0:03:00.016   EditPlaylist1 2
+0:03:00.016   EditPlaylist2b 2, return 0
+0:03:00.016   SONGSBUFFER 0 Reset
+0:03:00.016   SONGSBUFFER 0 Reset
+0:03:00.016   EditPlaylist2 0
+0:04:00.031   EditPlaylist1 1
+0:04:00.031   EditPlaylist2b 1, return 0
+0:04:00.031   EditPlaylist1 0
+0:04:00.031   EditPlaylist1 2
+0:04:00.031   EditPlaylist2b 2, return 0
+0:04:00.031   SONGSBUFFER 0 Reset
+0:04:00.031   SONGSBUFFER 0 Reset
+0:04:00.031   EditPlaylist2 0
+0:05:00.031   EditPlaylist1 1
+0:05:00.031   EditPlaylist2b 1, return 0
+0:05:00.031   EditPlaylist1 0
+0:05:00.031   EditPlaylist1 2
+0:05:00.031   EditPlaylist2b 2, return 0
+0:05:00.031   SONGSBUFFER 0 Reset
+0:05:00.031   SONGSBUFFER 0 Reset
+0:05:00.031   EditPlaylist2 0
+0:06:00.047   EditPlaylist1 1
+0:06:00.047   EditPlaylist2b 1, return 0
+0:06:00.047   EditPlaylist1 0
+0:06:00.047   EditPlaylist1 2
+0:06:00.047   EditPlaylist2b 2, return 0
+0:06:00.047   SONGSBUFFER 0 Reset
+0:06:00.047   SONGSBUFFER 0 Reset
+0:06:00.047   EditPlaylist2 0
+0:07:00.016   EditPlaylist1 1
+0:07:00.016   EditPlaylist2b 1, return 0
+0:07:00.016   EditPlaylist1 0
+0:07:00.016   EditPlaylist1 2
+0:07:00.016   EditPlaylist2b 2, return 0
+0:07:00.016   SONGSBUFFER 0 Reset
+0:07:00.016   SONGSBUFFER 0 Reset
+0:07:00.016   EditPlaylist2 0
+0:07:37.906   Settings done
+0:08:00.016   EditPlaylist1 1
+0:08:00.016   EditPlaylist2b 1, return 0
+0:08:00.016   EditPlaylist1 0
+0:08:00.016   EditPlaylist1 2
+0:08:00.016   EditPlaylist2b 2, return 0
+0:08:00.016   SONGSBUFFER 0 Reset
+0:08:00.016   SONGSBUFFER 0 Reset
+0:08:00.016   EditPlaylist2 0
+0:09:00.031   EditPlaylist1 1
+0:09:00.031   EditPlaylist2b 1, return 0
+0:09:00.031   EditPlaylist1 0
+0:09:00.031   EditPlaylist1 2
+0:09:00.031   EditPlaylist2b 2, return 0
+0:09:00.031   SONGSBUFFER 0 Reset
+0:09:00.031   SONGSBUFFER 0 Reset
+0:09:00.031   EditPlaylist2 0
+0:10:00.016   EditPlaylist1 1
+0:10:00.016   EditPlaylist2b 1, return 0
+0:10:00.016   EditPlaylist1 0
+0:10:00.016   EditPlaylist1 2
+0:10:00.016   EditPlaylist2b 2, return 0
+0:10:00.016   SONGSBUFFER 0 Reset
+0:10:00.016   SONGSBUFFER 0 Reset
+0:10:00.016   EditPlaylist2 0
+0:11:00.016   EditPlaylist1 1
+0:11:00.016   EditPlaylist2b 1, return 0
+0:11:00.016   EditPlaylist1 0
+0:11:00.016   EditPlaylist1 2
+0:11:00.016   EditPlaylist2b 2, return 0
+0:11:00.031   SONGSBUFFER 0 Reset
+0:11:00.031   SONGSBUFFER 0 Reset
+0:11:00.031   EditPlaylist2 0
+0:12:00.031   EditPlaylist1 1
+0:12:00.031   EditPlaylist2b 1, return 0
+0:12:00.031   EditPlaylist1 0
+0:12:00.031   EditPlaylist1 2
+0:12:00.031   EditPlaylist2b 2, return 0
+0:12:00.031   SONGSBUFFER 0 Reset
+0:12:00.031   SONGSBUFFER 0 Reset
+0:12:00.031   EditPlaylist2 0
+0:13:00.047   EditPlaylist1 1
+0:13:00.047   EditPlaylist2b 1, return 0
+0:13:00.047   EditPlaylist1 0
+0:13:00.047   EditPlaylist1 2
+0:13:00.047   EditPlaylist2b 2, return 0
+0:13:00.047   SONGSBUFFER 0 Reset
+0:13:00.047   SONGSBUFFER 0 Reset
+0:13:00.047   EditPlaylist2 0
+0:14:00.031   EditPlaylist1 1
+0:14:00.031   EditPlaylist2b 1, return 0
+0:14:00.031   EditPlaylist1 0
+0:14:00.031   EditPlaylist1 2
+0:14:00.031   EditPlaylist2b 2, return 0
+0:14:00.031   SONGSBUFFER 0 Reset
+0:14:00.031   SONGSBUFFER 0 Reset
+0:14:00.031   EditPlaylist2 0
+0:15:00.031   EditPlaylist1 1
+0:15:00.031   EditPlaylist2b 1, return 0
+0:15:00.031   EditPlaylist1 0
+0:15:00.031   EditPlaylist1 2
+0:15:00.031   EditPlaylist2b 2, return 0
+0:15:00.031   SONGSBUFFER 0 Reset
+0:15:00.031   SONGSBUFFER 0 Reset
+0:15:00.031   EditPlaylist2 0
+0:16:00.000   EditPlaylist1 1
+0:16:00.000   EditPlaylist2b 1, return 0
+0:16:00.000   EditPlaylist1 0
+0:16:00.000   EditPlaylist1 2
+0:16:00.000   EditPlaylist2b 2, return 0
+0:16:00.000   SONGSBUFFER 0 Reset
+0:16:00.000   SONGSBUFFER 0 Reset
+0:16:00.000   EditPlaylist2 0
+0:17:00.031   EditPlaylist1 1
+0:17:00.031   EditPlaylist2b 1, return 0
+0:17:00.031   EditPlaylist1 0
+0:17:00.031   EditPlaylist1 2
+0:17:00.031   EditPlaylist2b 2, return 0
+0:17:00.031   SONGSBUFFER 0 Reset
+0:17:00.031   SONGSBUFFER 0 Reset
+0:17:00.031   EditPlaylist2 0
+0:18:00.047   EditPlaylist1 1
+0:18:00.047   EditPlaylist2b 1, return 0
+0:18:00.047   EditPlaylist1 0
+0:18:00.047   EditPlaylist1 2
+0:18:00.047   EditPlaylist2b 2, return 0
+0:18:00.047   SONGSBUFFER 0 Reset
+0:18:00.047   SONGSBUFFER 0 Reset
+0:18:00.047   EditPlaylist2 0
+0:19:00.016   EditPlaylist1 1
+0:19:00.031   EditPlaylist2b 1, return 0
+0:19:00.031   EditPlaylist1 0
+0:19:00.031   EditPlaylist1 2
+0:19:00.031   EditPlaylist2b 2, return 0
+0:19:00.031   SONGSBUFFER 0 Reset
+0:19:00.031   SONGSBUFFER 0 Reset
+0:19:00.031   EditPlaylist2 0
+0:20:00.000   EditPlaylist1 1
+0:20:00.000   EditPlaylist2b 1, return 0
+0:20:00.000   EditPlaylist1 0
+0:20:00.000   EditPlaylist1 2
+0:20:00.000   EditPlaylist2b 2, return 0
+0:20:00.000   SONGSBUFFER 0 Reset
+0:20:00.000   SONGSBUFFER 0 Reset
+0:20:00.000   EditPlaylist2 0
+0:21:00.031   EditPlaylist1 1
+0:21:00.031   EditPlaylist2b 1, return 0
+0:21:00.031   EditPlaylist1 0
+0:21:00.031   EditPlaylist1 2
+0:21:00.031   EditPlaylist2b 2, return 0
+0:21:00.031   SONGSBUFFER 0 Reset
+0:21:00.031   SONGSBUFFER 0 Reset
+0:21:00.031   EditPlaylist2 0
+0:22:00.016   EditPlaylist1 1
+0:22:00.016   EditPlaylist2b 1, return 0
+0:22:00.016   EditPlaylist1 0
+0:22:00.016   EditPlaylist1 2
+0:22:00.016   EditPlaylist2b 2, return 0
+0:22:00.016   SONGSBUFFER 0 Reset
+0:22:00.016   SONGSBUFFER 0 Reset
+0:22:00.016   EditPlaylist2 0
+0:23:00.047   EditPlaylist1 1
+0:23:00.047   EditPlaylist2b 1, return 0
+0:23:00.047   EditPlaylist1 0
+0:23:00.047   EditPlaylist1 2
+0:23:00.047   EditPlaylist2b 2, return 0
+0:23:00.047   SONGSBUFFER 0 Reset
+0:23:00.063   SONGSBUFFER 0 Reset
+0:23:00.063   EditPlaylist2 0
+0:24:00.016   EditPlaylist1 1
+0:24:00.016   EditPlaylist2b 1, return 0
+0:24:00.016   EditPlaylist1 0
+0:24:00.016   EditPlaylist1 2
+0:24:00.016   EditPlaylist2b 2, return 0
+0:24:00.016   SONGSBUFFER 0 Reset
+0:24:00.016   SONGSBUFFER 0 Reset
+0:24:00.016   EditPlaylist2 0
+0:25:00.047   EditPlaylist1 1
+0:25:00.047   EditPlaylist2b 1, return 0
+0:25:00.047   EditPlaylist1 0
+0:25:00.047   EditPlaylist1 2
+0:25:00.047   EditPlaylist2b 2, return 0
+0:25:00.047   SONGSBUFFER 0 Reset
+0:25:00.047   SONGSBUFFER 0 Reset
+0:25:00.047   EditPlaylist2 0
+0:26:00.000   EditPlaylist1 1
+0:26:00.000   EditPlaylist2b 1, return 0
+0:26:00.000   EditPlaylist1 0
+0:26:00.000   EditPlaylist1 2
+0:26:00.000   EditPlaylist2b 2, return 0
+0:26:00.000   SONGSBUFFER 0 Reset
+0:26:00.000   SONGSBUFFER 0 Reset
+0:26:00.000   EditPlaylist2 0
+0:27:00.031   EditPlaylist1 1
+0:27:00.031   EditPlaylist2b 1, return 0
+0:27:00.031   EditPlaylist1 0
+0:27:00.031   EditPlaylist1 2
+0:27:00.031   EditPlaylist2b 2, return 0
+0:27:00.031   SONGSBUFFER 0 Reset
+0:27:00.031   SONGSBUFFER 0 Reset
+0:27:00.031   EditPlaylist2 0
+0:28:00.031   EditPlaylist1 1
+0:28:00.031   EditPlaylist2b 1, return 0
+0:28:00.031   EditPlaylist1 0
+0:28:00.031   EditPlaylist1 2
+0:28:00.031   EditPlaylist2b 2, return 0
+0:28:00.031   SONGSBUFFER 0 Reset
+0:28:00.031   SONGSBUFFER 0 Reset
+0:28:00.031   EditPlaylist2 0
+0:29:00.000   EditPlaylist1 1
+0:29:00.000   EditPlaylist2b 1, return 0
+0:29:00.000   EditPlaylist1 0
+0:29:00.000   EditPlaylist1 2
+0:29:00.000   EditPlaylist2b 2, return 0
+0:29:00.016   SONGSBUFFER 0 Reset
+0:29:00.016   SONGSBUFFER 0 Reset
+0:29:00.016   EditPlaylist2 0
+0:30:00.063   EditPlaylist1 1
+0:30:00.063   EditPlaylist2b 1, return 0
+0:30:00.063   EditPlaylist1 0
+0:30:00.063   EditPlaylist1 2
+0:30:00.063   EditPlaylist2b 2, return 0
+0:30:00.063   SONGSBUFFER 0 Reset
+0:30:00.063   SONGSBUFFER 0 Reset
+0:30:00.063   EditPlaylist2 0
+0:31:00.000   EditPlaylist1 1
+0:31:00.000   EditPlaylist2b 1, return 0
+0:31:00.000   EditPlaylist1 0
+0:31:00.000   EditPlaylist1 2
+0:31:00.000   EditPlaylist2b 2, return 0
+0:31:00.000   SONGSBUFFER 0 Reset
+0:31:00.000   SONGSBUFFER 0 Reset
+0:31:00.000   EditPlaylist2 0
+0:32:00.016   EditPlaylist1 1
+0:32:00.016   EditPlaylist2b 1, return 0
+0:32:00.016   EditPlaylist1 0
+0:32:00.016   EditPlaylist1 2
+0:32:00.016   EditPlaylist2b 2, return 0
+0:32:00.016   SONGSBUFFER 0 Reset
+0:32:00.016   SONGSBUFFER 0 Reset
+0:32:00.016   EditPlaylist2 0
+0:33:00.047   EditPlaylist1 1
+0:33:00.047   EditPlaylist2b 1, return 0
+0:33:00.047   EditPlaylist1 0
+0:33:00.047   EditPlaylist1 2
+0:33:00.047   EditPlaylist2b 2, return 0
+0:33:00.047   SONGSBUFFER 0 Reset
+0:33:00.047   SONGSBUFFER 0 Reset
+0:33:00.047   EditPlaylist2 0
+0:34:00.000   EditPlaylist1 1
+0:34:00.016   EditPlaylist2b 1, return 0
+0:34:00.016   EditPlaylist1 0
+0:34:00.016   EditPlaylist1 2
+0:34:00.016   EditPlaylist2b 2, return 0
+0:34:00.016   SONGSBUFFER 0 Reset
+0:34:00.016   SONGSBUFFER 0 Reset
+0:34:00.016   EditPlaylist2 0
+0:35:00.000   EditPlaylist1 1
+0:35:00.016   EditPlaylist2b 1, return 0
+0:35:00.016   EditPlaylist1 0
+0:35:00.016   EditPlaylist1 2
+0:35:00.016   EditPlaylist2b 2, return 0
+0:35:00.016   SONGSBUFFER 0 Reset
+0:35:00.016   SONGSBUFFER 0 Reset
+0:35:00.016   EditPlaylist2 0
+0:36:00.016   EditPlaylist1 1
+0:36:00.016   EditPlaylist2b 1, return 0
+0:36:00.016   EditPlaylist1 0
+0:36:00.016   EditPlaylist1 2
+0:36:00.016   EditPlaylist2b 2, return 0
+0:36:00.016   SONGSBUFFER 0 Reset
+0:36:00.016   SONGSBUFFER 0 Reset
+0:36:00.016   EditPlaylist2 0
+0:37:00.031   EditPlaylist1 1
+0:37:00.031   EditPlaylist2b 1, return 0
+0:37:00.031   EditPlaylist1 0
+0:37:00.047   EditPlaylist1 2
+0:37:00.047   EditPlaylist2b 2, return 0
+0:37:00.047   SONGSBUFFER 0 Reset
+0:37:00.047   SONGSBUFFER 0 Reset
+0:37:00.047   EditPlaylist2 0
+0:38:00.000   EditPlaylist1 1
+0:38:00.000   EditPlaylist2b 1, return 0
+0:38:00.000   EditPlaylist1 0
+0:38:00.000   EditPlaylist1 2
+0:38:00.000   EditPlaylist2b 2, return 0
+0:38:00.000   SONGSBUFFER 0 Reset
+0:38:00.000   SONGSBUFFER 0 Reset
+0:38:00.000   EditPlaylist2 0
+0:39:00.016   EditPlaylist1 1
+0:39:00.016   EditPlaylist2b 1, return 0
+0:39:00.016   EditPlaylist1 0
+0:39:00.016   EditPlaylist1 2
+0:39:00.016   EditPlaylist2b 2, return 0
+0:39:00.016   SONGSBUFFER 0 Reset
+0:39:00.016   SONGSBUFFER 0 Reset
+0:39:00.016   EditPlaylist2 0
+0:40:00.047   EditPlaylist1 1
+0:40:00.047   EditPlaylist2b 1, return 0
+0:40:00.047   EditPlaylist1 0
+0:40:00.047   EditPlaylist1 2
+0:40:00.047   EditPlaylist2b 2, return 0
+0:40:00.047   SONGSBUFFER 0 Reset
+0:40:00.047   SONGSBUFFER 0 Reset
+0:40:00.047   EditPlaylist2 0
+0:41:00.000   EditPlaylist1 1
+0:41:00.000   EditPlaylist2b 1, return 0
+0:41:00.000   EditPlaylist1 0
+0:41:00.000   EditPlaylist1 2
+0:41:00.000   EditPlaylist2b 2, return 0
+0:41:00.000   SONGSBUFFER 0 Reset
+0:41:00.000   SONGSBUFFER 0 Reset
+0:41:00.000   EditPlaylist2 0
+0:42:00.016   EditPlaylist1 1
+0:42:00.016   EditPlaylist2b 1, return 0
+0:42:00.016   EditPlaylist1 0
+0:42:00.016   EditPlaylist1 2
+0:42:00.016   EditPlaylist2b 2, return 0
+0:42:00.016   SONGSBUFFER 0 Reset
+0:42:00.016   SONGSBUFFER 0 Reset
+0:42:00.016   EditPlaylist2 0
+0:43:00.000   EditPlaylist1 1
+0:43:00.000   EditPlaylist2b 1, return 0
+0:43:00.000   EditPlaylist1 0
+0:43:00.000   EditPlaylist1 2
+0:43:00.000   EditPlaylist2b 2, return 0
+0:43:00.000   SONGSBUFFER 0 Reset
+0:43:00.000   SONGSBUFFER 0 Reset
+0:43:00.000   EditPlaylist2 0
+0:44:00.000   EditPlaylist1 1
+0:44:00.000   EditPlaylist2b 1, return 0
+0:44:00.000   EditPlaylist1 0
+0:44:00.000   EditPlaylist1 2
+0:44:00.000   EditPlaylist2b 2, return 0
+0:44:00.000   SONGSBUFFER 0 Reset
+0:44:00.000   SONGSBUFFER 0 Reset
+0:44:00.000   EditPlaylist2 0
+0:45:00.047   EditPlaylist1 1
+0:45:00.047   EditPlaylist2b 1, return 0
+0:45:00.047   EditPlaylist1 0
+0:45:00.047   EditPlaylist1 2
+0:45:00.047   EditPlaylist2b 2, return 0
+0:45:00.047   SONGSBUFFER 0 Reset
+0:45:00.047   SONGSBUFFER 0 Reset
+0:45:00.047   EditPlaylist2 0
+0:46:00.031   EditPlaylist1 1
+0:46:00.031   EditPlaylist2b 1, return 0
+0:46:00.031   EditPlaylist1 0
+0:46:00.031   EditPlaylist1 2
+0:46:00.031   EditPlaylist2b 2, return 0
+0:46:00.031   SONGSBUFFER 0 Reset
+0:46:00.031   SONGSBUFFER 0 Reset
+0:46:00.031   EditPlaylist2 0
+0:47:00.047   EditPlaylist1 1
+0:47:00.047   EditPlaylist2b 1, return 0
+0:47:00.047   EditPlaylist1 0
+0:47:00.047   EditPlaylist1 2
+0:47:00.047   EditPlaylist2b 2, return 0
+0:47:00.047   SONGSBUFFER 0 Reset
+0:47:00.047   SONGSBUFFER 0 Reset
+0:47:00.047   EditPlaylist2 0
+0:48:00.000   EditPlaylist1 1
+0:48:00.000   EditPlaylist2b 1, return 0
+0:48:00.016   EditPlaylist1 0
+0:48:00.016   EditPlaylist1 2
+0:48:00.016   EditPlaylist2b 2, return 0
+0:48:00.016   SONGSBUFFER 0 Reset
+0:48:00.016   SONGSBUFFER 0 Reset
+0:48:00.016   EditPlaylist2 0
+0:49:00.016   EditPlaylist1 1
+0:49:00.016   EditPlaylist2b 1, return 0
+0:49:00.016   EditPlaylist1 0
+0:49:00.016   EditPlaylist1 2
+0:49:00.016   EditPlaylist2b 2, return 0
+0:49:00.016   SONGSBUFFER 0 Reset
+0:49:00.016   SONGSBUFFER 0 Reset
+0:49:00.016   EditPlaylist2 0
+0:50:00.047   EditPlaylist1 1
+0:50:00.047   EditPlaylist2b 1, return 0
+0:50:00.047   EditPlaylist1 0
+0:50:00.047   EditPlaylist1 2
+0:50:00.047   EditPlaylist2b 2, return 0
+0:50:00.063   SONGSBUFFER 0 Reset
+0:50:00.063   SONGSBUFFER 0 Reset
+0:50:00.063   EditPlaylist2 0
+0:51:00.031   EditPlaylist1 1
+0:51:00.031   EditPlaylist2b 1, return 0
+0:51:00.031   EditPlaylist1 0
+0:51:00.031   EditPlaylist1 2
+0:51:00.031   EditPlaylist2b 2, return 0
+0:51:00.031   SONGSBUFFER 0 Reset
+0:51:00.031   SONGSBUFFER 0 Reset
+0:51:00.031   EditPlaylist2 0
+0:52:00.047   EditPlaylist1 1
+0:52:00.063   EditPlaylist2b 1, return 0
+0:52:00.063   EditPlaylist1 0
+0:52:00.063   EditPlaylist1 2
+0:52:00.063   EditPlaylist2b 2, return 0
+0:52:00.063   SONGSBUFFER 0 Reset
+0:52:00.063   SONGSBUFFER 0 Reset
+0:52:00.063   EditPlaylist2 0
+0:53:00.047   EditPlaylist1 1
+0:53:00.047   EditPlaylist2b 1, return 0
+0:53:00.047   EditPlaylist1 0
+0:53:00.063   EditPlaylist1 2
+0:53:00.063   EditPlaylist2b 2, return 0
+0:53:00.063   SONGSBUFFER 0 Reset
+0:53:00.063   SONGSBUFFER 0 Reset
+0:53:00.063   EditPlaylist2 0
+0:54:00.016   EditPlaylist1 1
+0:54:00.016   EditPlaylist2b 1, return 0
+0:54:00.016   EditPlaylist1 0
+0:54:00.016   EditPlaylist1 2
+0:54:00.016   EditPlaylist2b 2, return 0
+0:54:00.016   SONGSBUFFER 0 Reset
+0:54:00.016   SONGSBUFFER 0 Reset
+0:54:00.016   EditPlaylist2 0
+0:55:00.016   EditPlaylist1 1
+0:55:00.016   EditPlaylist2b 1, return 0
+0:55:00.016   EditPlaylist1 0
+0:55:00.016   EditPlaylist1 2
+0:55:00.016   EditPlaylist2b 2, return 0
+0:55:00.016   SONGSBUFFER 0 Reset
+0:55:00.016   SONGSBUFFER 0 Reset
+0:55:00.016   EditPlaylist2 0
+0:56:00.031   EditPlaylist1 1
+0:56:00.031   EditPlaylist2b 1, return 0
+0:56:00.031   EditPlaylist1 0
+0:56:00.031   EditPlaylist1 2
+0:56:00.031   EditPlaylist2b 2, return 0
+0:56:00.031   SONGSBUFFER 0 Reset
+0:56:00.031   SONGSBUFFER 0 Reset
+0:56:00.031   EditPlaylist2 0
+0:57:00.000   EditPlaylist1 1
+0:57:00.000   EditPlaylist2b 1, return 0
+0:57:00.000   EditPlaylist1 0
+0:57:00.000   EditPlaylist1 2
+0:57:00.000   EditPlaylist2b 2, return 0
+0:57:00.000   SONGSBUFFER 0 Reset
+0:57:00.000   SONGSBUFFER 0 Reset
+0:57:00.000   EditPlaylist2 0
+0:58:00.047   EditPlaylist1 1
+0:58:00.047   EditPlaylist2b 1, return 0
+0:58:00.063   EditPlaylist1 0
+0:58:00.063   EditPlaylist1 2
+0:58:00.063   EditPlaylist2b 2, return 0
+0:58:00.063   SONGSBUFFER 0 Reset
+0:58:00.063   SONGSBUFFER 0 Reset
+0:58:00.063   EditPlaylist2 0
+0:59:00.016   EditPlaylist1 1
+0:59:00.016   EditPlaylist2b 1, return 0
+0:59:00.016   EditPlaylist1 0
+0:59:00.016   EditPlaylist1 2
+0:59:00.016   EditPlaylist2b 2, return 0
+0:59:00.016   SONGSBUFFER 0 Reset
+0:59:00.016   SONGSBUFFER 0 Reset
+0:59:00.016   EditPlaylist2 0
+1:00:00.047   EditPlaylist1 1
+1:00:00.047   EditPlaylist2b 1, return 0
+1:00:00.047   EditPlaylist1 0
+1:00:00.047   EditPlaylist1 2
+1:00:00.047   EditPlaylist2b 2, return 0
+1:00:00.047   SONGSBUFFER 0 Reset
+1:00:00.047   SONGSBUFFER 0 Reset
+1:00:00.047   EditPlaylist2 0
+1:01:00.016   EditPlaylist1 1
+1:01:00.016   EditPlaylist2b 1, return 0
+1:01:00.016   EditPlaylist1 0
+1:01:00.016   EditPlaylist1 2
+1:01:00.016   EditPlaylist2b 2, return 0
+1:01:00.016   SONGSBUFFER 0 Reset
+1:01:00.016   SONGSBUFFER 0 Reset
+1:01:00.016   EditPlaylist2 0
+1:02:00.016   EditPlaylist1 1
+1:02:00.016   EditPlaylist2b 1, return 0
+1:02:00.016   EditPlaylist1 0
+1:02:00.016   EditPlaylist1 2
+1:02:00.016   EditPlaylist2b 2, return 0
+1:02:00.016   SONGSBUFFER 0 Reset
+1:02:00.016   SONGSBUFFER 0 Reset
+1:02:00.016   EditPlaylist2 0
+1:03:00.016   EditPlaylist1 1
+1:03:00.016   EditPlaylist2b 1, return 0
+1:03:00.016   EditPlaylist1 0
+1:03:00.016   EditPlaylist1 2
+1:03:00.016   EditPlaylist2b 2, return 0
+1:03:00.016   SONGSBUFFER 0 Reset
+1:03:00.016   SONGSBUFFER 0 Reset
+1:03:00.016   EditPlaylist2 0
+1:04:00.016   EditPlaylist1 1
+1:04:00.016   EditPlaylist2b 1, return 0
+1:04:00.016   EditPlaylist1 0
+1:04:00.016   EditPlaylist1 2
+1:04:00.016   EditPlaylist2b 2, return 0
+1:04:00.016   SONGSBUFFER 0 Reset
+1:04:00.016   SONGSBUFFER 0 Reset
+1:04:00.016   EditPlaylist2 0
+1:05:00.016   EditPlaylist1 1
+1:05:00.016   EditPlaylist2b 1, return 0
+1:05:00.016   EditPlaylist1 0
+1:05:00.016   EditPlaylist1 2
+1:05:00.016   EditPlaylist2b 2, return 0
+1:05:00.016   SONGSBUFFER 0 Reset
+1:05:00.016   SONGSBUFFER 0 Reset
+1:05:00.016   EditPlaylist2 0
+1:06:00.047   EditPlaylist1 1
+1:06:00.047   EditPlaylist2b 1, return 0
+1:06:00.047   EditPlaylist1 0
+1:06:00.047   EditPlaylist1 2
+1:06:00.047   EditPlaylist2b 2, return 0
+1:06:00.047   SONGSBUFFER 0 Reset
+1:06:00.047   SONGSBUFFER 0 Reset
+1:06:00.047   EditPlaylist2 0
+1:07:00.047   EditPlaylist1 1
+1:07:00.047   EditPlaylist2b 1, return 0
+1:07:00.047   EditPlaylist1 0
+1:07:00.047   EditPlaylist1 2
+1:07:00.047   EditPlaylist2b 2, return 0
+1:07:00.047   SONGSBUFFER 0 Reset
+1:07:00.047   SONGSBUFFER 0 Reset
+1:07:00.047   EditPlaylist2 0
+1:08:00.000   EditPlaylist1 1
+1:08:00.000   EditPlaylist2b 1, return 0
+1:08:00.000   EditPlaylist1 0
+1:08:00.000   EditPlaylist1 2
+1:08:00.000   EditPlaylist2b 2, return 0
+1:08:00.000   SONGSBUFFER 0 Reset
+1:08:00.000   SONGSBUFFER 0 Reset
+1:08:00.000   EditPlaylist2 0
+1:09:00.000   EditPlaylist1 1
+1:09:00.000   EditPlaylist2b 1, return 0
+1:09:00.000   EditPlaylist1 0
+1:09:00.000   EditPlaylist1 2
+1:09:00.000   EditPlaylist2b 2, return 0
+1:09:00.000   SONGSBUFFER 0 Reset
+1:09:00.000   SONGSBUFFER 0 Reset
+1:09:00.000   EditPlaylist2 0
+1:10:00.031   EditPlaylist1 1
+1:10:00.031   EditPlaylist2b 1, return 0
+1:10:00.031   EditPlaylist1 0
+1:10:00.031   EditPlaylist1 2
+1:10:00.031   EditPlaylist2b 2, return 0
+1:10:00.031   SONGSBUFFER 0 Reset
+1:10:00.031   SONGSBUFFER 0 Reset
+1:10:00.031   EditPlaylist2 0
+1:11:00.047   EditPlaylist1 1
+1:11:00.047   EditPlaylist2b 1, return 0
+1:11:00.047   EditPlaylist1 0
+1:11:00.047   EditPlaylist1 2
+1:11:00.047   EditPlaylist2b 2, return 0
+1:11:00.047   SONGSBUFFER 0 Reset
+1:11:00.047   SONGSBUFFER 0 Reset
+1:11:00.047   EditPlaylist2 0
+1:12:00.016   EditPlaylist1 1
+1:12:00.016   EditPlaylist2b 1, return 0
+1:12:00.031   EditPlaylist1 0
+1:12:00.031   EditPlaylist1 2
+1:12:00.031   EditPlaylist2b 2, return 0
+1:12:00.031   SONGSBUFFER 0 Reset
+1:12:00.031   SONGSBUFFER 0 Reset
+1:12:00.031   EditPlaylist2 0
+1:13:00.047   EditPlaylist1 1
+1:13:00.047   EditPlaylist2b 1, return 0
+1:13:00.047   EditPlaylist1 0
+1:13:00.047   EditPlaylist1 2
+1:13:00.047   EditPlaylist2b 2, return 0
+1:13:00.063   SONGSBUFFER 0 Reset
+1:13:00.063   SONGSBUFFER 0 Reset
+1:13:00.063   EditPlaylist2 0
+1:14:00.000   EditPlaylist1 1
+1:14:00.000   EditPlaylist2b 1, return 0
+1:14:00.000   EditPlaylist1 0
+1:14:00.000   EditPlaylist1 2
+1:14:00.000   EditPlaylist2b 2, return 0
+1:14:00.000   SONGSBUFFER 0 Reset
+1:14:00.000   SONGSBUFFER 0 Reset
+1:14:00.000   EditPlaylist2 0
+1:15:00.031   EditPlaylist1 1
+1:15:00.031   EditPlaylist2b 1, return 0
+1:15:00.031   EditPlaylist1 0
+1:15:00.031   EditPlaylist1 2
+1:15:00.031   EditPlaylist2b 2, return 0
+1:15:00.031   SONGSBUFFER 0 Reset
+1:15:00.047   SONGSBUFFER 0 Reset
+1:15:00.047   EditPlaylist2 0
+1:16:00.047   EditPlaylist1 1
+1:16:00.047   EditPlaylist2b 1, return 0
+1:16:00.047   EditPlaylist1 0
+1:16:00.047   EditPlaylist1 2
+1:16:00.047   EditPlaylist2b 2, return 0
+1:16:00.047   SONGSBUFFER 0 Reset
+1:16:00.047   SONGSBUFFER 0 Reset
+1:16:00.047   EditPlaylist2 0
+1:17:00.016   EditPlaylist1 1
+1:17:00.016   EditPlaylist2b 1, return 0
+1:17:00.016   EditPlaylist1 0
+1:17:00.016   EditPlaylist1 2
+1:17:00.016   EditPlaylist2b 2, return 0
+1:17:00.016   SONGSBUFFER 0 Reset
+1:17:00.016   SONGSBUFFER 0 Reset
+1:17:00.031   EditPlaylist2 0
+1:18:00.031   EditPlaylist1 1
+1:18:00.031   EditPlaylist2b 1, return 0
+1:18:00.031   EditPlaylist1 0
+1:18:00.031   EditPlaylist1 2
+1:18:00.031   EditPlaylist2b 2, return 0
+1:18:00.031   SONGSBUFFER 0 Reset
+1:18:00.031   SONGSBUFFER 0 Reset
+1:18:00.031   EditPlaylist2 0
+1:19:00.000   EditPlaylist1 1
+1:19:00.000   EditPlaylist2b 1, return 0
+1:19:00.000   EditPlaylist1 0
+1:19:00.000   EditPlaylist1 2
+1:19:00.000   EditPlaylist2b 2, return 0
+1:19:00.000   SONGSBUFFER 0 Reset
+1:19:00.000   SONGSBUFFER 0 Reset
+1:19:00.000   EditPlaylist2 0
+1:20:00.016   EditPlaylist1 1
+1:20:00.016   EditPlaylist2b 1, return 0
+1:20:00.016   EditPlaylist1 0
+1:20:00.016   EditPlaylist1 2
+1:20:00.016   EditPlaylist2b 2, return 0
+1:20:00.031   SONGSBUFFER 0 Reset
+1:20:00.031   SONGSBUFFER 0 Reset
+1:20:00.031   EditPlaylist2 0
+1:21:00.016   EditPlaylist1 1
+1:21:00.016   EditPlaylist2b 1, return 0
+1:21:00.016   EditPlaylist1 0
+1:21:00.016   EditPlaylist1 2
+1:21:00.016   EditPlaylist2b 2, return 0
+1:21:00.016   SONGSBUFFER 0 Reset
+1:21:00.016   SONGSBUFFER 0 Reset
+1:21:00.016   EditPlaylist2 0
+1:22:00.031   EditPlaylist1 1
+1:22:00.031   EditPlaylist2b 1, return 0
+1:22:00.031   EditPlaylist1 0
+1:22:00.031   EditPlaylist1 2
+1:22:00.031   EditPlaylist2b 2, return 0
+1:22:00.031   SONGSBUFFER 0 Reset
+1:22:00.031   SONGSBUFFER 0 Reset
+1:22:00.031   EditPlaylist2 0
+1:23:00.016   EditPlaylist1 1
+1:23:00.016   EditPlaylist2b 1, return 0
+1:23:00.016   EditPlaylist1 0
+1:23:00.016   EditPlaylist1 2
+1:23:00.031   EditPlaylist2b 2, return 0
+1:23:00.031   SONGSBUFFER 0 Reset
+1:23:00.031   SONGSBUFFER 0 Reset
+1:23:00.031   EditPlaylist2 0
+1:24:00.047   EditPlaylist1 1
+1:24:00.047   EditPlaylist2b 1, return 0
+1:24:00.047   EditPlaylist1 0
+1:24:00.047   EditPlaylist1 2
+1:24:00.047   EditPlaylist2b 2, return 0
+1:24:00.047   SONGSBUFFER 0 Reset
+1:24:00.047   SONGSBUFFER 0 Reset
+1:24:00.047   EditPlaylist2 0
+1:25:00.047   EditPlaylist1 1
+1:25:00.047   EditPlaylist2b 1, return 0
+1:25:00.047   EditPlaylist1 0
+1:25:00.047   EditPlaylist1 2
+1:25:00.047   EditPlaylist2b 2, return 0
+1:25:00.063   SONGSBUFFER 0 Reset
+1:25:00.063   SONGSBUFFER 0 Reset
+1:25:00.063   EditPlaylist2 0
+1:25:19.047   LOG: Qnet terminated
